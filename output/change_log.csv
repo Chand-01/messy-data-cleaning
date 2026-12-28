@@ -1,0 +1,1397 @@
+﻿line,order_id,column,before,after,action
+2,SO-5324,order_date,46227,2026-07-24,standardised
+2,SO-5324,customer,rosa owens,Rosa Owens,standardised
+2,SO-5324,email, rosa.owens@example.com,rosa.owens@example.com,standardised
+2,SO-5324,country,canada,Canada,standardised
+2,SO-5324,unit_price,USD 64.00,64.00,standardised
+2,SO-5324,total,USD 64.00,64.00,standardised
+2,SO-5324,status,Deliverd,Delivered,standardised
+3,SO-5006,order_date,46204,2026-07-01,standardised
+3,SO-5006,email,INES.KING@EXAMPLE.COM,ines.king@example.com,standardised
+3,SO-5006,status,pending,Pending,standardised
+4,SO-5273,order_date,"August 15, 2026",2026-08-15,standardised
+4,SO-5273,product,steel water bottle,Steel Water Bottle,standardised
+4,SO-5273,total,$72.00,72.00,standardised
+4,SO-5273,status,Deliverd,Delivered,standardised
+5,SO-5075,order_date,06/07/2026,2026-07-06,standardised
+5,SO-5075,customer,Karen Nolan  ,Karen Nolan,standardised
+5,SO-5075,qty,two,2,standardised
+5,SO-5075,unit_price,USD 64.00,64.00,standardised
+6,SO-5118,order_date,26.11.26,2026-11-26,standardised
+6,SO-5118,email,maria.lewis @ example.com,maria.lewis@example.com,standardised
+6,SO-5118,status,DELIVERED,Delivered,standardised
+7,SO-5026,order_date,"November 18, 2026",2026-11-18,standardised
+7,SO-5026,email,DAVID.OWENS@EXAMPLE.COM,david.owens@example.com,standardised
+7,SO-5026,country,germany,Germany,standardised
+8,SO-5130,order_date,46272,2026-09-07,standardised
+8,SO-5130,customer,NICK LEWIS,Nick Lewis,standardised
+8,SO-5130,email,nick.lewis @ example.com,nick.lewis@example.com,standardised
+8,SO-5130,product,led desk lamp,LED Desk Lamp,standardised
+9,SO-5105,country,Untied Kingdom,United Kingdom,standardised
+10,SO-5395,order_date,46326,2026-10-31,standardised
+10,SO-5395,country,germany,Germany,standardised
+11,SO-5114,order_date,23/09/2026,2026-09-23,standardised
+11,SO-5114,country,Untied Kingdom,United Kingdom,standardised
+11,SO-5114,status,cancel,Cancelled,standardised
+12,SO-5155,product,LED DESK LAMP,LED Desk Lamp,standardised
+12,SO-5155,status,delivered,Delivered,standardised
+13,SO-5248,order_date,46294,2026-09-29,standardised
+13,SO-5248,country,Austrailia,Australia,standardised
+13,SO-5248,unit_price,14.00 USD,14.00,standardised
+13,SO-5248,status,DELIVERED,Delivered,standardised
+14,SO-5145,product,LED  Desk  Lamp,LED Desk Lamp,standardised
+14,SO-5145,unit_price,$39.00,39.00,standardised
+15,SO-5307,order_date,"August 27, 2026",2026-08-27,standardised
+15,SO-5307,unit_price,USD 39.00,39.00,standardised
+16,SO-5004,qty,8 pcs,8,standardised
+16,SO-5004,unit_price,39.00 USD,39.00,standardised
+16,SO-5004,status,delivered,Delivered,standardised
+17,SO-5247,order_date,12 Jul 2026,2026-07-12,standardised
+17,SO-5247,customer,ALICE WOOD,Alice Wood,standardised
+17,SO-5247,product,COTTON THROW BLANKET,Cotton Throw Blanket,standardised
+17,SO-5247,qty,two,2,standardised
+17,SO-5247,status,delivered,Delivered,standardised
+18,SO-5077,order_date,27 Jul 2026,2026-07-27,standardised
+18,SO-5077,customer,"Irwin, Jack",Jack Irwin,standardised
+19,SO-5110,order_date,27/07/2026,2026-07-27,standardised
+19,SO-5110,status,delivered,Delivered,standardised
+20,SO-5021,order_date,46248,2026-08-14,standardised
+20,SO-5021,email,SAM.IRWIN@EXAMPLE.COM,sam.irwin@example.com,standardised
+20,SO-5021,country,Austrailia,Australia,standardised
+20,SO-5021,product,Travel  Backpack,Travel Backpack,standardised
+20,SO-5021,status,PENDING,Pending,standardised
+21,SO-5196,order_date,24.07.26,2026-07-24,standardised
+21,SO-5196,customer,EMMA PEREZ,Emma Perez,standardised
+21,SO-5196,country,DE,Germany,standardised
+21,SO-5196,qty,four,4,standardised
+22,SO-5233,customer,Alice  Owens,Alice Owens,standardised
+22,SO-5233,email, alice.owens@example.com,alice.owens@example.com,standardised
+22,SO-5233,country,united states,United States,standardised
+22,SO-5233,unit_price,39.00 USD,39.00,standardised
+22,SO-5233,status,returned,Returned,standardised
+23,SO-5223,customer,LEO FOSTER,Leo Foster,standardised
+23,SO-5223,unit_price,USD 36.00,36.00,standardised
+23,SO-5223,total,$288.00,288.00,standardised
+23,SO-5223,status,Deliverd,Delivered,standardised
+24,SO-5341,order_date,6 Nov 2026,2026-11-06,standardised
+24,SO-5341,customer,paul moore,Paul Moore,standardised
+24,SO-5341,country,US,United States,standardised
+24,SO-5341,status,Deliverd,Delivered,standardised
+25,SO-5032,country,germany,Germany,standardised
+26,SO-5291,customer,"Moore, Leo",Leo Moore,standardised
+26,SO-5291,total,,108.00,filled from qty x price
+26,SO-5291,status,Deliverd,Delivered,standardised
+27,SO-5076,order_date,08/09/2026,2026-09-08,standardised
+27,SO-5076,status,Deliverd,Delivered,standardised
+28,SO-5366,country,canada,Canada,standardised
+28,SO-5366,status,delivered,Delivered,standardised
+29,,row,,,empty row removed
+30,SO-5178,customer,carla lewis,Carla Lewis,standardised
+30,SO-5178,country,DE,Germany,standardised
+30,SO-5178,qty,two,2,standardised
+30,SO-5178,unit_price,$64.00,64.00,standardised
+30,SO-5178,total,USD 128.00,128.00,standardised
+31,SO-5039,order_date,01/08/2026,2026-08-01,standardised
+31,SO-5039,qty,six,6,standardised
+31,SO-5039,total,,234.00,filled from qty x price
+32,SO-5156,order_date,05/10/2026,2026-10-05,standardised
+32,SO-5156,product,LED Desk Lamp  ,LED Desk Lamp,standardised
+33,SO-5403,customer,CARLA JONES,Carla Jones,standardised
+33,SO-5403,unit_price,$39.00,39.00,standardised
+33,SO-5403,status,delivered,Delivered,standardised
+34,SO-5332,order_date,46233,2026-07-30,standardised
+34,SO-5332,country,CANADA,Canada,standardised
+34,SO-5332,total,,384.00,filled from qty x price
+35,SO-5188,unit_price,$14.00,14.00,standardised
+35,SO-5188,total,$14.00,14.00,standardised
+36,SO-5369,status,Deliverd,Delivered,standardised
+37,SO-5349,order_date,20.09.26,2026-09-20,standardised
+37,SO-5349,customer,SAM GREEN,Sam Green,standardised
+37,SO-5349,email,sam.green @ example.com,sam.green@example.com,standardised
+38,SO-5395,row,,,duplicate removed
+39,SO-5256,order_date,46212,2026-07-09,standardised
+39,SO-5256,country,canada,Canada,standardised
+39,SO-5256,product,cotton throw blanket,Cotton Throw Blanket,standardised
+40,SO-5417,order_date,"July 28, 2026",2026-07-28,standardised
+40,SO-5417,country,united states,United States,standardised
+40,SO-5417,qty,two,2,standardised
+40,SO-5417,unit_price,$18.00,18.00,standardised
+40,SO-5417,status,PENDING,Pending,standardised
+41,SO-5138,status,delivered,Delivered,standardised
+42,SO-5409,email,OLGA.OWENS@EXAMPLE.COM,olga.owens@example.com,standardised
+42,SO-5409,country,UK,United Kingdom,standardised
+43,SO-5412,customer,jack irwin,Jack Irwin,standardised
+43,SO-5412,status,DELIVERED,Delivered,standardised
+44,SO-5159,order_date,46307,2026-10-12,standardised
+44,SO-5159,customer,Karen  Hughes,Karen Hughes,standardised
+44,SO-5159,qty,two,2,standardised
+44,SO-5159,total,USD 72.00,72.00,standardised
+44,SO-5159,status,delivered,Delivered,standardised
+45,SO-5374,order_date,18/09/2026,2026-09-18,standardised
+45,SO-5374,customer,Olga  Diaz,Olga Diaz,standardised
+45,SO-5374,email,olga.diaz @ example.com,olga.diaz@example.com,standardised
+45,SO-5374,country,Untied Kingdom,United Kingdom,standardised
+45,SO-5374,unit_price,$18.00,18.00,standardised
+46,SO-5348,customer,leo adams,Leo Adams,standardised
+46,SO-5348,status,canceled,Cancelled,standardised
+47,SO-5260,total,,396.00,filled from qty x price
+48,SO-5228,order_date,46255,2026-08-21,standardised
+49,SO-5254,order_date,11.09.26,2026-09-11,standardised
+49,SO-5254,email,TINA.OWENS@EXAMPLE.COM,tina.owens@example.com,standardised
+49,SO-5254,unit_price,14.00 USD,14.00,standardised
+50,SO-5027,order_date,17 Nov 2026,2026-11-17,standardised
+50,SO-5027,customer,GINA GREEN,Gina Green,standardised
+51,SO-5277,customer,ben evans,Ben Evans,standardised
+51,SO-5277,country,germany,Germany,standardised
+51,SO-5277,qty,8 pcs,8,standardised
+51,SO-5277,status,Deliverd,Delivered,standardised
+52,SO-5068,customer,"Jones, Sam",Sam Jones,standardised
+52,SO-5068,country,Untied Kingdom,United Kingdom,standardised
+52,SO-5068,status,DELIVERED,Delivered,standardised
+53,SO-5107,order_date,30/08/2026,2026-08-30,standardised
+53,SO-5107,customer,"Baker, Carla",Carla Baker,standardised
+53,SO-5107,country,AUS,Australia,standardised
+53,SO-5107,total,,72.00,filled from qty x price
+53,SO-5107,status,RETURNED,Returned,standardised
+54,SO-5420,qty,two,2,standardised
+54,SO-5420,unit_price,14.00 USD,14.00,standardised
+54,SO-5420,total,$28.00,28.00,standardised
+55,SO-5157,email,gina.diaz @ example.com,gina.diaz@example.com,standardised
+56,SO-5263,unit_price,$36.00,36.00,standardised
+56,SO-5263,status,Deliverd,Delivered,standardised
+57,SO-5147,order_date,29/07/2026,2026-07-29,standardised
+57,SO-5147,customer,DAVID OWENS,David Owens,standardised
+58,SO-5040,order_date,46353,2026-11-27,standardised
+58,SO-5040,customer,"Perez, David",David Perez,standardised
+58,SO-5040,total,,432.00,filled from qty x price
+58,SO-5040,status,PENDING,Pending,standardised
+59,SO-5010,order_date,46332,2026-11-06,standardised
+59,SO-5010,customer,"Clark, Ben",Ben Clark,standardised
+59,SO-5010,status,DELIVERED,Delivered,standardised
+60,SO-5197,email,sam.lewis @ example.com,sam.lewis@example.com,standardised
+60,SO-5197,country,US,United States,standardised
+60,SO-5197,qty,9 pcs,9,standardised
+61,SO-5049,order_date,27.08.26,2026-08-27,standardised
+61,SO-5049,country,united kingdom,United Kingdom,standardised
+61,SO-5049,product,LED  Desk  Lamp,LED Desk Lamp,standardised
+62,SO-5184,order_date,"August 6, 2026",2026-08-06,standardised
+62,SO-5184,unit_price,45.00 USD,45.00,standardised
+63,SO-5384,order_date,"August 27, 2026",2026-08-27,standardised
+63,SO-5384,customer,Karen Adams  ,Karen Adams,standardised
+63,SO-5384,country,U.K.,United Kingdom,standardised
+63,SO-5384,product,NOTEBOOK PACK OF 5,Notebook Pack of 5,standardised
+63,SO-5384,status,Return,Returned,standardised
+64,SO-5176,order_date,11 Sep 2026,2026-09-11,standardised
+65,SO-5378,customer,"Diaz, Sam",Sam Diaz,standardised
+65,SO-5378,country,united states,United States,standardised
+65,SO-5378,unit_price,36.00 USD,36.00,standardised
+65,SO-5378,status,Deliverd,Delivered,standardised
+66,SO-5164,order_date,20.07.26,2026-07-20,standardised
+66,SO-5164,customer,"Scott, Carla",Carla Scott,standardised
+66,SO-5164,country,AUS,Australia,standardised
+66,SO-5164,product,STEEL WATER BOTTLE,Steel Water Bottle,standardised
+66,SO-5164,status,DELIVERED,Delivered,standardised
+67,SO-5073,email, leo.owens@example.com,leo.owens@example.com,standardised
+67,SO-5073,country,U.K.,United Kingdom,standardised
+67,SO-5073,qty,two,2,standardised
+68,SO-5065,country,united states,United States,standardised
+68,SO-5065,unit_price,USD 18.00,18.00,standardised
+68,SO-5065,status,delivered,Delivered,standardised
+69,SO-5031,order_date,21/09/2026,2026-09-21,standardised
+69,SO-5031,customer,HENRY MOORE,Henry Moore,standardised
+69,SO-5031,qty,one,1,standardised
+69,SO-5031,status,DELIVERED,Delivered,standardised
+70,SO-5201,order_date,28.08.26,2026-08-28,standardised
+71,SO-5319,order_date,46301,2026-10-06,standardised
+71,SO-5319,country,USA,United States,standardised
+71,SO-5319,unit_price,USD 36.00,36.00,standardised
+71,SO-5319,total,$36.00,36.00,standardised
+72,SO-5230,order_date,17 Jul 2026,2026-07-17,standardised
+72,SO-5230,customer,paul hughes,Paul Hughes,standardised
+72,SO-5230,country,U.K.,United Kingdom,standardised
+72,SO-5230,total,$70.00,70.00,standardised
+72,SO-5230,status,PENDING,Pending,standardised
+73,SO-5318,order_date,5 Aug 2026,2026-08-05,standardised
+73,SO-5318,customer,Ines  Perez,Ines Perez,standardised
+74,SO-5062,order_date,"July 19, 2026",2026-07-19,standardised
+74,SO-5062,country,united kingdom,United Kingdom,standardised
+74,SO-5062,status,delivered,Delivered,standardised
+75,SO-5240,country,USA,United States,standardised
+76,SO-5327,product,Cotton  Throw  Blanket,Cotton Throw Blanket,standardised
+77,SO-5012,country,Austrailia,Australia,standardised
+77,SO-5012,unit_price,18.00 USD,18.00,standardised
+77,SO-5012,total,,180.00,filled from qty x price
+77,SO-5012,status,pending,Pending,standardised
+78,SO-5123,order_date,03.08.26,2026-08-03,standardised
+79,SO-5162,country,australia,Australia,standardised
+79,SO-5162,unit_price,45.00 USD,45.00,standardised
+79,SO-5162,total,,135.00,filled from qty x price
+79,SO-5162,status,RETURNED,Returned,standardised
+80,SO-5284,order_date,16.11.26,2026-11-16,standardised
+80,SO-5284,customer, Ben Green,Ben Green,standardised
+80,SO-5284,product,LED DESK LAMP,LED Desk Lamp,standardised
+80,SO-5284,total,,78.00,filled from qty x price
+81,SO-5337,product,laptop stand,Laptop Stand,standardised
+81,SO-5337,qty,three,3,standardised
+81,SO-5337,status,Deliverd,Delivered,standardised
+82,SO-5362,order_date,13.08.26,2026-08-13,standardised
+82,SO-5362,unit_price,36.00 USD,36.00,standardised
+83,SO-5253,order_date,07.07.26,2026-07-07,standardised
+83,SO-5253,customer,David  Clark,David Clark,standardised
+83,SO-5253,email, david.clark@example.com,david.clark@example.com,standardised
+83,SO-5253,country,CA,Canada,standardised
+83,SO-5253,total,$126.00,126.00,standardised
+83,SO-5253,status,pending,Pending,standardised
+84,SO-5292,order_date,16 Sep 2026,2026-09-16,standardised
+84,SO-5292,country,DE,Germany,standardised
+84,SO-5292,total,USD 72.00,72.00,standardised
+85,SO-5273,row,,,duplicate removed
+86,SO-5198,order_date,46218,2026-07-15,standardised
+86,SO-5198,email, rosa.moore@example.com,rosa.moore@example.com,standardised
+86,SO-5198,product,laptop stand,Laptop Stand,standardised
+87,SO-5089,total,$256.00,256.00,standardised
+88,SO-5172,order_date,"August 28, 2026",2026-08-28,standardised
+89,SO-5168,country,U.S.,United States,standardised
+89,SO-5168,product,steel water bottle,Steel Water Bottle,standardised
+89,SO-5168,qty,six,6,standardised
+89,SO-5168,total,,108.00,filled from qty x price
+90,SO-5028,order_date,2 Sep 2026,2026-09-02,standardised
+90,SO-5028,country,CA,Canada,standardised
+90,SO-5028,total,,36.00,filled from qty x price
+91,SO-5066,order_date,"July 27, 2026",2026-07-27,standardised
+91,SO-5066,product,travel backpack,Travel Backpack,standardised
+91,SO-5066,unit_price,64.00 USD,64.00,standardised
+91,SO-5066,status,delivered,Delivered,standardised
+92,SO-5406,order_date,"September 29, 2026",2026-09-29,standardised
+92,SO-5406,customer, Emma Diaz,Emma Diaz,standardised
+92,SO-5406,qty,12 pcs,12,standardised
+92,SO-5406,unit_price,USD 39.00,39.00,standardised
+93,SO-5072,order_date,10.09.26,2026-09-10,standardised
+93,SO-5072,customer,NICK HUGHES,Nick Hughes,standardised
+93,SO-5072,country,DE,Germany,standardised
+93,SO-5072,unit_price,64.00 USD,64.00,standardised
+93,SO-5072,status,pending,Pending,standardised
+94,SO-5202,order_date,"August 29, 2026",2026-08-29,standardised
+94,SO-5202,email,ALICE.KING@EXAMPLE.COM,alice.king@example.com,standardised
+94,SO-5202,country,UK,United Kingdom,standardised
+94,SO-5202,product,COTTON THROW BLANKET,Cotton Throw Blanket,standardised
+94,SO-5202,unit_price,USD 45.00,45.00,standardised
+94,SO-5202,total,,180.00,filled from qty x price
+95,SO-5087,customer,OLGA NOLAN,Olga Nolan,standardised
+95,SO-5087,country,australia,Australia,standardised
+95,SO-5087,unit_price,36.00 USD,36.00,standardised
+95,SO-5087,status,cancel,Cancelled,standardised
+96,SO-5398,order_date,46283,2026-09-18,standardised
+96,SO-5398,email, rosa.owens@example.com,rosa.owens@example.com,standardised
+96,SO-5398,country,USA,United States,standardised
+97,SO-5385,order_date,46346,2026-11-20,standardised
+97,SO-5385,unit_price,$45.00,45.00,standardised
+97,SO-5385,status,delivered,Delivered,standardised
+98,SO-5405,order_date,46284,2026-09-19,standardised
+98,SO-5405,customer,DAVID ADAMS,David Adams,standardised
+98,SO-5405,country,united kingdom,United Kingdom,standardised
+98,SO-5405,unit_price,39.00 USD,39.00,standardised
+98,SO-5405,total,,117.00,filled from qty x price
+98,SO-5405,status,Deliverd,Delivered,standardised
+99,SO-5404,email,OLGA.FOSTER@EXAMPLE.COM,olga.foster@example.com,standardised
+99,SO-5404,country,Germny,Germany,standardised
+99,SO-5404,qty,10 pcs,10,standardised
+100,SO-5293,order_date,17 Jul 2026,2026-07-17,standardised
+100,SO-5293,qty,12 pcs,12,standardised
+100,SO-5293,unit_price,$36.00,36.00,standardised
+100,SO-5293,total,,432.00,filled from qty x price
+101,SO-5243,order_date,46284,2026-09-19,standardised
+101,SO-5243,product, LED Desk Lamp,LED Desk Lamp,standardised
+101,SO-5243,total,$117.00,117.00,standardised
+101,SO-5243,status,cancel,Cancelled,standardised
+102,SO-5306,email,PAUL.JONES@EXAMPLE.COM,paul.jones@example.com,standardised
+102,SO-5306,status,Return,Returned,standardised
+103,,row,,,empty row removed
+104,SO-5025,order_date,24 Aug 2026,2026-08-24,standardised
+104,SO-5025,customer,"Green, Emma",Emma Green,standardised
+104,SO-5025,email, emma.green@example.com,emma.green@example.com,standardised
+104,SO-5025,country,USA,United States,standardised
+104,SO-5025,total,,180.00,filled from qty x price
+105,SO-5052,order_date,46321,2026-10-26,standardised
+105,SO-5052,customer,paul jones,Paul Jones,standardised
+105,SO-5052,unit_price,39.00 USD,39.00,standardised
+106,SO-5354,order_date,31/10/2026,2026-10-31,standardised
+106,SO-5354,email, umar.king@example.com,umar.king@example.com,standardised
+106,SO-5354,product, Notebook Pack of 5,Notebook Pack of 5,standardised
+107,SO-5296,order_date,26.10.26,2026-10-26,standardised
+107,SO-5296,customer,GINA SCOTT,Gina Scott,standardised
+107,SO-5296,country,Germny,Germany,standardised
+107,SO-5296,status,DELIVERED,Delivered,standardised
+108,SO-5353,email, david.king@example.com,david.king@example.com,standardised
+109,SO-5148,order_date,01/08/2026,2026-08-01,standardised
+109,SO-5148,customer,NICK WOOD,Nick Wood,standardised
+109,SO-5148,country,Austrailia,Australia,standardised
+109,SO-5148,product,NOTEBOOK PACK OF 5,Notebook Pack of 5,standardised
+109,SO-5148,unit_price,USD 14.00,14.00,standardised
+110,SO-5015,country,Austrailia,Australia,standardised
+110,SO-5015,qty,three,3,standardised
+110,SO-5015,unit_price,USD 14.00,14.00,standardised
+110,SO-5015,status,PENDING,Pending,standardised
+111,SO-5305,order_date,"November 20, 2026",2026-11-20,standardised
+111,SO-5305,customer,ROSA NOLAN,Rosa Nolan,standardised
+111,SO-5305,email,rosa.nolan @ example.com,rosa.nolan@example.com,standardised
+111,SO-5305,product,TRAVEL BACKPACK,Travel Backpack,standardised
+111,SO-5305,total,$128.00,128.00,standardised
+111,SO-5305,status,pend.,Pending,standardised
+112,SO-5169,order_date,06/10/2026,2026-10-06,standardised
+112,SO-5169,customer,carla owens,Carla Owens,standardised
+112,SO-5169,unit_price,$18.00,18.00,standardised
+112,SO-5169,total,,72.00,filled from qty x price
+112,SO-5169,status,pend.,Pending,standardised
+113,SO-5251,unit_price,18.00 USD,18.00,standardised
+113,SO-5251,total,,18.00,filled from qty x price
+113,SO-5251,status,Deliverd,Delivered,standardised
+114,SO-5131,order_date,12/10/2026,2026-10-12,standardised
+114,SO-5131,product,steel water bottle,Steel Water Bottle,standardised
+115,SO-5016,order_date,01/10/2026,2026-10-01,standardised
+115,SO-5016,country,canada,Canada,standardised
+115,SO-5016,product,travel backpack,Travel Backpack,standardised
+115,SO-5016,unit_price,USD 64.00,64.00,standardised
+115,SO-5016,total,USD 64.00,64.00,standardised
+116,SO-5124,order_date,28 Jul 2026,2026-07-28,standardised
+116,SO-5124,customer,tina baker,Tina Baker,standardised
+116,SO-5124,product,STEEL WATER BOTTLE,Steel Water Bottle,standardised
+116,SO-5124,unit_price,18.00 USD,18.00,standardised
+116,SO-5124,total,,18.00,filled from qty x price
+117,SO-5367,customer,david clark,David Clark,standardised
+117,SO-5367,country,Untied Kingdom,United Kingdom,standardised
+117,SO-5367,product,LED Desk Lamp  ,LED Desk Lamp,standardised
+117,SO-5367,unit_price,39.00 USD,39.00,standardised
+117,SO-5367,status,pending,Pending,standardised
+118,SO-5093,order_date,"July 30, 2026",2026-07-30,standardised
+118,SO-5093,unit_price,$45.00,45.00,standardised
+118,SO-5093,total,,225.00,filled from qty x price
+119,SO-5290,order_date,21/10/2026,2026-10-21,standardised
+119,SO-5290,email,emma.baker @ example.com,emma.baker@example.com,standardised
+119,SO-5290,country,AUS,Australia,standardised
+119,SO-5290,status,Deliverd,Delivered,standardised
+120,SO-5106,country,CA,Canada,standardised
+120,SO-5106,product,Cotton  Throw  Blanket,Cotton Throw Blanket,standardised
+120,SO-5106,unit_price,$45.00,45.00,standardised
+121,SO-5057,order_date,"November 19, 2026",2026-11-19,standardised
+121,SO-5057,customer,"Foster, Carla",Carla Foster,standardised
+121,SO-5057,email,carla.foster @ example.com,carla.foster@example.com,standardised
+122,SO-5214,customer,carla reed,Carla Reed,standardised
+122,SO-5214,country,germany,Germany,standardised
+122,SO-5214,total,$36.00,36.00,standardised
+123,SO-5289,order_date,46254,2026-08-20,standardised
+123,SO-5289,country,UK,United Kingdom,standardised
+123,SO-5289,total,,315.00,filled from qty x price
+123,SO-5289,status,delivered,Delivered,standardised
+124,SO-5275,order_date,20 Aug 2026,2026-08-20,standardised
+124,SO-5275,email, ben.diaz@example.com,ben.diaz@example.com,standardised
+124,SO-5275,unit_price,64.00 USD,64.00,standardised
+125,SO-5208,email,nick.reed @ example.com,nick.reed@example.com,standardised
+125,SO-5208,country,AUS,Australia,standardised
+125,SO-5208,unit_price,USD 18.00,18.00,standardised
+125,SO-5208,status,DELIVERED,Delivered,standardised
+126,SO-5258,order_date,25/09/2026,2026-09-25,standardised
+126,SO-5258,customer,LEO IRWIN,Leo Irwin,standardised
+126,SO-5258,email, leo.irwin@example.com,leo.irwin@example.com,standardised
+126,SO-5258,country,united states,United States,standardised
+126,SO-5258,product,notebook pack of 5,Notebook Pack of 5,standardised
+126,SO-5258,status,cancel,Cancelled,standardised
+127,SO-5351,country,UK,United Kingdom,standardised
+127,SO-5351,unit_price,14.00 USD,14.00,standardised
+128,SO-5064,country,DE,Germany,standardised
+128,SO-5064,qty,three,3,standardised
+128,SO-5064,status,Deliverd,Delivered,standardised
+129,SO-5092,order_date,05.10.26,2026-10-05,standardised
+129,SO-5092,unit_price,$64.00,64.00,standardised
+129,SO-5092,total,$256.00,256.00,standardised
+130,SO-5042,order_date,"November 7, 2026",2026-11-07,standardised
+130,SO-5042,customer,ALICE MOORE,Alice Moore,standardised
+130,SO-5042,country,AUS,Australia,standardised
+131,SO-5343,customer, Olga Scott,Olga Scott,standardised
+131,SO-5343,status,delivered,Delivered,standardised
+132,SO-5339,order_date,21.09.26,2026-09-21,standardised
+132,SO-5339,country,CANADA,Canada,standardised
+132,SO-5339,unit_price,USD 64.00,64.00,standardised
+132,SO-5339,status,DELIVERED,Delivered,standardised
+133,SO-5153,order_date,31/07/2026,2026-07-31,standardised
+134,SO-5200,customer,MARIA PEREZ,Maria Perez,standardised
+134,SO-5200,email, maria.perez@example.com,maria.perez@example.com,standardised
+134,SO-5200,country,U.S.,United States,standardised
+135,SO-5017,order_date,31 Jul 2026,2026-07-31,standardised
+136,SO-5038,order_date,"August 8, 2026",2026-08-08,standardised
+136,SO-5038,customer,HENRY OWENS,Henry Owens,standardised
+136,SO-5038,unit_price,$18.00,18.00,standardised
+137,SO-5090,order_date,14.11.26,2026-11-14,standardised
+137,SO-5090,email,ROSA.MOORE@EXAMPLE.COM,rosa.moore@example.com,standardised
+137,SO-5090,country,UK,United Kingdom,standardised
+137,SO-5090,qty,four,4,standardised
+137,SO-5090,status,Deliverd,Delivered,standardised
+138,SO-5194,order_date,"September 20, 2026",2026-09-20,standardised
+138,SO-5194,total,,234.00,filled from qty x price
+138,SO-5194,status,Deliverd,Delivered,standardised
+139,SO-5229,customer,Ben Wood  ,Ben Wood,standardised
+139,SO-5229,email,BEN.WOOD@EXAMPLE.COM,ben.wood@example.com,standardised
+140,SO-5383,status,Deliverd,Delivered,standardised
+141,SO-5078,customer,INES IRWIN,Ines Irwin,standardised
+142,SO-5238,order_date,07.09.26,2026-09-07,standardised
+142,SO-5238,country,Untied Kingdom,United Kingdom,standardised
+143,SO-5336,order_date,"July 15, 2026",2026-07-15,standardised
+143,SO-5336,customer,karen diaz,Karen Diaz,standardised
+144,SO-5272,order_date,04.08.26,2026-08-04,standardised
+144,SO-5272,country,US,United States,standardised
+145,SO-5416,order_date,46237,2026-08-03,standardised
+145,SO-5416,country,united kingdom,United Kingdom,standardised
+145,SO-5416,qty,six,6,standardised
+145,SO-5416,total,,84.00,filled from qty x price
+146,SO-5326,order_date,17.10.26,2026-10-17,standardised
+146,SO-5326,customer, Rosa Moore,Rosa Moore,standardised
+146,SO-5326,unit_price,64.00 USD,64.00,standardised
+147,SO-5218,order_date,08.08.26,2026-08-08,standardised
+147,SO-5218,country,australia,Australia,standardised
+147,SO-5218,product,TRAVEL BACKPACK,Travel Backpack,standardised
+147,SO-5218,unit_price,USD 64.00,64.00,standardised
+147,SO-5218,total,,192.00,filled from qty x price
+148,SO-5146,order_date,"October 12, 2026",2026-10-12,standardised
+148,SO-5146,product,cotton throw blanket,Cotton Throw Blanket,standardised
+148,SO-5146,status,Deliverd,Delivered,standardised
+149,SO-5137,order_date,"July 21, 2026",2026-07-21,standardised
+149,SO-5137,unit_price,USD 18.00,18.00,standardised
+149,SO-5137,total,,54.00,filled from qty x price
+149,SO-5137,status,delivered,Delivered,standardised
+150,SO-5185,order_date,17 Oct 2026,2026-10-17,standardised
+150,SO-5185,customer,PAUL IRWIN,Paul Irwin,standardised
+150,SO-5185,email, paul.irwin@example.com,paul.irwin@example.com,standardised
+150,SO-5185,product, Cotton Throw Blanket,Cotton Throw Blanket,standardised
+150,SO-5185,status,pend.,Pending,standardised
+151,SO-5242,order_date,20/09/2026,2026-09-20,standardised
+151,SO-5242,customer,"Green, Paul",Paul Green,standardised
+151,SO-5242,email, paul.green@example.com,paul.green@example.com,standardised
+151,SO-5242,status,Deliverd,Delivered,standardised
+152,SO-5257,order_date,"July 9, 2026",2026-07-09,standardised
+152,SO-5257,country,CANADA,Canada,standardised
+152,SO-5257,status,DELIVERED,Delivered,standardised
+153,SO-5005,order_date,46350,2026-11-24,standardised
+153,SO-5005,unit_price,$18.00,18.00,standardised
+153,SO-5005,status,Deliverd,Delivered,standardised
+154,SO-5340,order_date,21 Sep 2026,2026-09-21,standardised
+154,SO-5340,customer,David Scott  ,David Scott,standardised
+154,SO-5340,email,david.scott @ example.com,david.scott@example.com,standardised
+154,SO-5340,total,,78.00,filled from qty x price
+155,SO-5352,order_date,"November 20, 2026",2026-11-20,standardised
+155,SO-5352,customer,TINA BAKER,Tina Baker,standardised
+155,SO-5352,total,$128.00,128.00,standardised
+155,SO-5352,status,delivered,Delivered,standardised
+156,SO-5136,order_date,04.11.26,2026-11-04,standardised
+156,SO-5136,country,canada,Canada,standardised
+156,SO-5136,product,Laptop Stand  ,Laptop Stand,standardised
+156,SO-5136,qty,two,2,standardised
+156,SO-5136,unit_price,USD 36.00,36.00,standardised
+157,SO-5061,customer,David  Wood,David Wood,standardised
+157,SO-5061,email, david.wood@example.com,david.wood@example.com,standardised
+158,SO-5204,order_date,30/10/2026,2026-10-30,standardised
+158,SO-5204,customer,Nick Wood  ,Nick Wood,standardised
+158,SO-5204,status,pend.,Pending,standardised
+159,SO-5149,order_date,"August 8, 2026",2026-08-08,standardised
+159,SO-5149,country,CANADA,Canada,standardised
+159,SO-5149,status,Deliverd,Delivered,standardised
+160,SO-5267,order_date,01/07/2026,2026-07-01,standardised
+160,SO-5267,customer,CARLA IRWIN,Carla Irwin,standardised
+160,SO-5267,country,Austrailia,Australia,standardised
+160,SO-5267,unit_price,USD 39.00,39.00,standardised
+161,SO-5071,qty,five,5,standardised
+161,SO-5071,total,,225.00,filled from qty x price
+161,SO-5071,status,Deliverd,Delivered,standardised
+162,SO-5290,row,,,duplicate removed
+163,SO-5381,order_date,46309,2026-10-14,standardised
+163,SO-5381,country,CA,Canada,standardised
+163,SO-5381,product,notebook pack of 5,Notebook Pack of 5,standardised
+163,SO-5381,total,,168.00,filled from qty x price
+164,SO-5036,order_date,46298,2026-10-03,standardised
+164,SO-5036,customer,Jack Clark  ,Jack Clark,standardised
+164,SO-5036,status,cancel,Cancelled,standardised
+165,SO-5331,country,U.K.,United Kingdom,standardised
+165,SO-5331,product,LAPTOP STAND,Laptop Stand,standardised
+165,SO-5331,unit_price,USD 36.00,36.00,standardised
+166,SO-5206,order_date,08/07/2026,2026-07-08,standardised
+166,SO-5206,status,pending,Pending,standardised
+167,SO-5276,order_date,08.10.26,2026-10-08,standardised
+167,SO-5276,email,INES.REED@EXAMPLE.COM,ines.reed@example.com,standardised
+167,SO-5276,unit_price,18.00 USD,18.00,standardised
+168,SO-5304,order_date,12 Sep 2026,2026-09-12,standardised
+168,SO-5304,customer,"Turner, Maria",Maria Turner,standardised
+168,SO-5304,unit_price,$39.00,39.00,standardised
+169,SO-5112,order_date,46234,2026-07-31,standardised
+169,SO-5112,customer,UMAR REED,Umar Reed,standardised
+169,SO-5112,country,CA,Canada,standardised
+169,SO-5112,product,COTTON THROW BLANKET,Cotton Throw Blanket,standardised
+169,SO-5112,status,delivered,Delivered,standardised
+171,SO-5410,product,TRAVEL BACKPACK,Travel Backpack,standardised
+171,SO-5410,status,DELIVERED,Delivered,standardised
+172,SO-5060,order_date,01/07/2026,2026-07-01,standardised
+172,SO-5060,customer,"Jones, Sam",Sam Jones,standardised
+172,SO-5060,total,$450.00,450.00,standardised
+173,SO-5081,order_date,46248,2026-08-14,standardised
+173,SO-5081,product,LAPTOP STAND,Laptop Stand,standardised
+173,SO-5081,unit_price,$36.00,36.00,standardised
+174,SO-5329,country,AUS,Australia,standardised
+174,SO-5329,total,USD 39.00,39.00,standardised
+175,SO-5167,order_date,17 Oct 2026,2026-10-17,standardised
+175,SO-5167,total,,72.00,filled from qty x price
+175,SO-5167,status,Deliverd,Delivered,standardised
+176,SO-5127,order_date,13 Sep 2026,2026-09-13,standardised
+176,SO-5127,product,notebook pack of 5,Notebook Pack of 5,standardised
+176,SO-5127,total,USD 84.00,84.00,standardised
+177,SO-5299,order_date,01/11/2026,2026-11-01,standardised
+177,SO-5299,customer,KAREN SCOTT,Karen Scott,standardised
+177,SO-5299,country,U.K.,United Kingdom,standardised
+177,SO-5299,status,DELIVERED,Delivered,standardised
+178,SO-5152,status,DELIVERED,Delivered,standardised
+179,SO-5082,order_date,06/07/2026,2026-07-06,standardised
+179,SO-5082,customer,Nick Nolan  ,Nick Nolan,standardised
+179,SO-5082,country,Germny,Germany,standardised
+180,SO-5335,order_date,"October 25, 2026",2026-10-25,standardised
+180,SO-5335,customer, Carla Green,Carla Green,standardised
+180,SO-5335,status,RETURNED,Returned,standardised
+181,SO-5187,order_date,8 Oct 2026,2026-10-08,standardised
+181,SO-5187,customer,alice owens,Alice Owens,standardised
+181,SO-5187,product,laptop stand,Laptop Stand,standardised
+181,SO-5187,total,,180.00,filled from qty x price
+181,SO-5187,status,delivered,Delivered,standardised
+182,SO-5372,country,U.S.,United States,standardised
+182,SO-5372,unit_price,$64.00,64.00,standardised
+183,SO-5094,customer,sam wood,Sam Wood,standardised
+183,SO-5094,email,SAM.WOOD@EXAMPLE.COM,sam.wood@example.com,standardised
+183,SO-5094,country,AUS,Australia,standardised
+183,SO-5094,product,Travel Backpack  ,Travel Backpack,standardised
+183,SO-5094,total,$704.00,704.00,standardised
+184,SO-5333,customer, Paul Jones,Paul Jones,standardised
+184,SO-5333,status,pend.,Pending,standardised
+185,SO-5063,qty,two,2,standardised
+185,SO-5063,unit_price,$14.00,14.00,standardised
+185,SO-5063,status,CANCELLED,Cancelled,standardised
+186,SO-5365,email, jack.perez@example.com,jack.perez@example.com,standardised
+186,SO-5365,country,germany,Germany,standardised
+186,SO-5365,unit_price,39.00 USD,39.00,standardised
+186,SO-5365,total,,195.00,filled from qty x price
+186,SO-5365,status,delivered,Delivered,standardised
+187,SO-5071,row,,,duplicate removed
+188,SO-5078,row,,,duplicate removed
+189,SO-5210,email, sam.king@example.com,sam.king@example.com,standardised
+189,SO-5210,total,,450.00,filled from qty x price
+189,SO-5210,status,cancel,Cancelled,standardised
+190,SO-5308,order_date,46346,2026-11-20,standardised
+190,SO-5308,total,USD 180.00,180.00,standardised
+190,SO-5308,status,delivered,Delivered,standardised
+191,SO-5324,row,,,duplicate removed
+192,SO-5239,order_date,05/11/2026,2026-11-05,standardised
+192,SO-5239,country,Austrailia,Australia,standardised
+192,SO-5239,product,LAPTOP STAND,Laptop Stand,standardised
+192,SO-5239,status,pend.,Pending,standardised
+193,SO-5360,order_date,14.09.26,2026-09-14,standardised
+193,SO-5360,email,david.king @ example.com,david.king@example.com,standardised
+193,SO-5360,country,US,United States,standardised
+193,SO-5360,product, Steel Water Bottle,Steel Water Bottle,standardised
+193,SO-5360,total,$36.00,36.00,standardised
+193,SO-5360,status,DELIVERED,Delivered,standardised
+194,SO-5129,order_date,46301,2026-10-06,standardised
+194,SO-5129,customer,BEN TURNER,Ben Turner,standardised
+194,SO-5129,unit_price,$39.00,39.00,standardised
+194,SO-5129,total,,117.00,filled from qty x price
+195,SO-5029,customer,"Green, Sam",Sam Green,standardised
+195,SO-5029,email,SAM.GREEN@EXAMPLE.COM,sam.green@example.com,standardised
+195,SO-5029,unit_price,18.00 USD,18.00,standardised
+196,SO-5039,row,,,duplicate removed
+197,SO-5246,order_date,"October 22, 2026",2026-10-22,standardised
+197,SO-5246,customer,"Moore, Umar",Umar Moore,standardised
+197,SO-5246,product,NOTEBOOK PACK OF 5,Notebook Pack of 5,standardised
+197,SO-5246,status,Deliverd,Delivered,standardised
+198,SO-5203,order_date,46241,2026-08-07,standardised
+198,SO-5203,status,Deliverd,Delivered,standardised
+199,SO-5161,order_date,"August 1, 2026",2026-08-01,standardised
+199,SO-5161,email,rosa.perez @ example.com,rosa.perez@example.com,standardised
+199,SO-5161,unit_price,USD 14.00,14.00,standardised
+199,SO-5161,total,$28.00,28.00,standardised
+200,SO-5023,email, henry.owens@example.com,henry.owens@example.com,standardised
+200,SO-5023,status,pending,Pending,standardised
+201,SO-5173,email,gina.turner @ example.com,gina.turner@example.com,standardised
+201,SO-5173,product,travel backpack,Travel Backpack,standardised
+202,SO-5140,order_date,"September 8, 2026",2026-09-08,standardised
+202,SO-5140,customer,karen green,Karen Green,standardised
+202,SO-5140,total,USD 45.00,45.00,standardised
+203,SO-5205,order_date,21.09.26,2026-09-21,standardised
+203,SO-5205,customer,umar moore,Umar Moore,standardised
+203,SO-5205,country,canada,Canada,standardised
+203,SO-5205,product,Laptop Stand  ,Laptop Stand,standardised
+203,SO-5205,total,,432.00,filled from qty x price
+204,SO-5046,order_date,"October 19, 2026",2026-10-19,standardised
+204,SO-5046,country,U.S.,United States,standardised
+204,SO-5046,total,USD 64.00,64.00,standardised
+204,SO-5046,status,RETURNED,Returned,standardised
+205,SO-5119,order_date,25 Nov 2026,2026-11-25,standardised
+206,SO-5086,order_date,19 Aug 2026,2026-08-19,standardised
+206,SO-5086,customer,"Owens, Tina",Tina Owens,standardised
+206,SO-5086,country,CANADA,Canada,standardised
+206,SO-5086,status,delivered,Delivered,standardised
+207,SO-5358,order_date,02/10/2026,2026-10-02,standardised
+207,SO-5358,email, emma.irwin@example.com,emma.irwin@example.com,standardised
+207,SO-5358,status,PENDING,Pending,standardised
+208,SO-5237,country,australia,Australia,standardised
+209,SO-5030,customer,sam evans,Sam Evans,standardised
+209,SO-5030,status,Deliverd,Delivered,standardised
+210,SO-5134,country,USA,United States,standardised
+210,SO-5134,product, Cotton Throw Blanket,Cotton Throw Blanket,standardised
+210,SO-5134,qty,six,6,standardised
+210,SO-5134,status,Deliverd,Delivered,standardised
+211,SO-5231,order_date,7 Nov 2026,2026-11-07,standardised
+211,SO-5231,country,Germny,Germany,standardised
+211,SO-5231,unit_price,$39.00,39.00,standardised
+211,SO-5231,status,delivered,Delivered,standardised
+212,SO-5384,row,,,duplicate removed
+214,SO-5170,order_date,11 Oct 2026,2026-10-11,standardised
+214,SO-5170,customer,MARIA HUGHES,Maria Hughes,standardised
+214,SO-5170,product,COTTON THROW BLANKET,Cotton Throw Blanket,standardised
+215,SO-5062,row,,,duplicate removed
+216,SO-5227,order_date,26 Sep 2026,2026-09-26,standardised
+216,SO-5227,email, maria.adams@example.com,maria.adams@example.com,standardised
+216,SO-5227,total,$39.00,39.00,standardised
+217,SO-5371,customer,"Perez, Umar",Umar Perez,standardised
+217,SO-5371,unit_price,$64.00,64.00,standardised
+217,SO-5371,status,pend.,Pending,standardised
+218,SO-5286,order_date,"September 19, 2026",2026-09-19,standardised
+218,SO-5286,email, olga.reed@example.com,olga.reed@example.com,standardised
+218,SO-5286,country,U.S.,United States,standardised
+218,SO-5286,status,PENDING,Pending,standardised
+219,SO-5058,order_date,46353,2026-11-27,standardised
+219,SO-5058,unit_price,USD 64.00,64.00,standardised
+220,SO-5132,order_date,18/07/2026,2026-07-18,standardised
+220,SO-5132,qty,five,5,standardised
+220,SO-5132,unit_price,$45.00,45.00,standardised
+221,SO-5079,order_date,46240,2026-08-06,standardised
+221,SO-5079,email, leo.wood@example.com,leo.wood@example.com,standardised
+221,SO-5079,status,DELIVERED,Delivered,standardised
+222,SO-5097,unit_price,USD 39.00,39.00,standardised
+223,SO-5350,order_date,46342,2026-11-16,standardised
+223,SO-5350,unit_price,USD 18.00,18.00,standardised
+224,SO-5119,row,,,duplicate removed
+225,SO-5380,country,U.S.,United States,standardised
+225,SO-5380,total,,45.00,filled from qty x price
+225,SO-5380,status,pend.,Pending,standardised
+226,SO-5069,product,COTTON THROW BLANKET,Cotton Throw Blanket,standardised
+226,SO-5069,unit_price,$45.00,45.00,standardised
+227,SO-5056,unit_price,USD 14.00,14.00,standardised
+227,SO-5056,total,$28.00,28.00,standardised
+228,SO-5219,order_date,18/07/2026,2026-07-18,standardised
+228,SO-5219,customer, Henry Owens,Henry Owens,standardised
+228,SO-5219,country,UK,United Kingdom,standardised
+229,SO-5215,order_date,17.08.26,2026-08-17,standardised
+229,SO-5215,unit_price,$45.00,45.00,standardised
+229,SO-5215,status,delivered,Delivered,standardised
+230,SO-5283,order_date,25 Jul 2026,2026-07-25,standardised
+230,SO-5283,customer,INES GREEN,Ines Green,standardised
+230,SO-5283,qty,four,4,standardised
+230,SO-5283,unit_price,USD 14.00,14.00,standardised
+230,SO-5283,status,CANCELLED,Cancelled,standardised
+231,SO-5122,status,cancel,Cancelled,standardised
+232,SO-5377,order_date,"August 15, 2026",2026-08-15,standardised
+232,SO-5377,email,frank.lewis @ example.com,frank.lewis@example.com,standardised
+232,SO-5377,country,USA,United States,standardised
+232,SO-5377,product,Travel  Backpack,Travel Backpack,standardised
+232,SO-5377,unit_price,USD 64.00,64.00,standardised
+233,SO-5045,order_date,27 Aug 2026,2026-08-27,standardised
+233,SO-5045,status,Deliverd,Delivered,standardised
+234,SO-5109,country,DE,Germany,standardised
+235,SO-5091,order_date,"October 8, 2026",2026-10-08,standardised
+235,SO-5091,customer, Ines Foster,Ines Foster,standardised
+235,SO-5091,qty,one,1,standardised
+235,SO-5091,unit_price,$36.00,36.00,standardised
+235,SO-5091,status,Deliverd,Delivered,standardised
+236,SO-5302,customer,leo baker,Leo Baker,standardised
+236,SO-5302,email,leo.baker @ example.com,leo.baker@example.com,standardised
+236,SO-5302,country,AUS,Australia,standardised
+236,SO-5302,unit_price,USD 18.00,18.00,standardised
+236,SO-5302,total,USD 180.00,180.00,standardised
+236,SO-5302,status,Deliverd,Delivered,standardised
+237,SO-5266,country,Untied Kingdom,United Kingdom,standardised
+238,SO-5044,country,UK,United Kingdom,standardised
+238,SO-5044,unit_price,$14.00,14.00,standardised
+239,SO-5008,order_date,"September 25, 2026",2026-09-25,standardised
+239,SO-5008,customer,"Reed, Karen",Karen Reed,standardised
+239,SO-5008,country,united states,United States,standardised
+240,SO-5287,customer,Frank  Jones,Frank Jones,standardised
+240,SO-5287,email,FRANK.JONES@EXAMPLE.COM,frank.jones@example.com,standardised
+240,SO-5287,country,AUS,Australia,standardised
+241,SO-5160,total,$72.00,72.00,standardised
+242,SO-5100,order_date,26 Jul 2026,2026-07-26,standardised
+242,SO-5100,country,Germny,Germany,standardised
+243,SO-5397,product,Steel Water Bottle  ,Steel Water Bottle,standardised
+244,SO-5311,order_date,25 Nov 2026,2026-11-25,standardised
+244,SO-5311,status,pend.,Pending,standardised
+245,SO-5265,order_date,"October 28, 2026",2026-10-28,standardised
+245,SO-5265,email,DAVID.BAKER@EXAMPLE.COM,david.baker@example.com,standardised
+245,SO-5265,country,UK,United Kingdom,standardised
+245,SO-5265,total,,45.00,filled from qty x price
+246,SO-5143,country,U.K.,United Kingdom,standardised
+246,SO-5143,status,pending,Pending,standardised
+247,SO-5032,row,,,duplicate removed
+248,SO-5144,unit_price,39.00 USD,39.00,standardised
+248,SO-5144,status,DELIVERED,Delivered,standardised
+249,SO-5088,email, leo.baker@example.com,leo.baker@example.com,standardised
+249,SO-5088,country,united kingdom,United Kingdom,standardised
+249,SO-5088,status,pend.,Pending,standardised
+250,SO-5316,order_date,46307,2026-10-12,standardised
+250,SO-5316,country,Untied Kingdom,United Kingdom,standardised
+250,SO-5316,product,STEEL WATER BOTTLE,Steel Water Bottle,standardised
+250,SO-5316,unit_price,18.00 USD,18.00,standardised
+251,SO-5350,row,,,duplicate removed
+252,SO-5067,order_date,20.07.26,2026-07-20,standardised
+252,SO-5067,customer,CARLA BAKER,Carla Baker,standardised
+252,SO-5067,email,CARLA.BAKER@EXAMPLE.COM,carla.baker@example.com,standardised
+252,SO-5067,country,DE,Germany,standardised
+252,SO-5067,total,,234.00,filled from qty x price
+252,SO-5067,status,returned,Returned,standardised
+253,SO-5117,order_date,20/09/2026,2026-09-20,standardised
+253,SO-5117,country,united kingdom,United Kingdom,standardised
+253,SO-5117,status,delivered,Delivered,standardised
+254,SO-5271,order_date,9 Oct 2026,2026-10-09,standardised
+254,SO-5271,email,tina.king @ example.com,tina.king@example.com,standardised
+254,SO-5271,country,U.K.,United Kingdom,standardised
+254,SO-5271,product, Notebook Pack of 5,Notebook Pack of 5,standardised
+254,SO-5271,total,USD 140.00,140.00,standardised
+254,SO-5271,status,Deliverd,Delivered,standardised
+255,SO-5418,order_date,23 Sep 2026,2026-09-23,standardised
+255,SO-5418,customer,alice green,Alice Green,standardised
+255,SO-5418,email, alice.green@example.com,alice.green@example.com,standardised
+255,SO-5418,total,USD 384.00,384.00,standardised
+256,SO-5407,order_date,46343,2026-11-17,standardised
+256,SO-5407,email,maria.clark @ example.com,maria.clark@example.com,standardised
+256,SO-5407,status,RETURNED,Returned,standardised
+257,SO-5282,customer,"Nolan, Ben",Ben Nolan,standardised
+257,SO-5282,country,AUS,Australia,standardised
+257,SO-5282,total,$42.00,42.00,standardised
+258,SO-5050,order_date,"November 15, 2026",2026-11-15,standardised
+258,SO-5050,customer,Gina  Lewis,Gina Lewis,standardised
+258,SO-5050,email, gina.lewis@example.com,gina.lewis@example.com,standardised
+258,SO-5050,country,U.S.,United States,standardised
+259,SO-5154,customer,Jack King  ,Jack King,standardised
+259,SO-5154,email, jack.king@example.com,jack.king@example.com,standardised
+259,SO-5154,country,AUS,Australia,standardised
+259,SO-5154,product,steel water bottle,Steel Water Bottle,standardised
+259,SO-5154,unit_price,18.00 USD,18.00,standardised
+259,SO-5154,status,returned,Returned,standardised
+260,SO-5183,order_date,"September 12, 2026",2026-09-12,standardised
+260,SO-5183,country,canada,Canada,standardised
+260,SO-5183,product,Notebook  Pack  of  5,Notebook Pack of 5,standardised
+260,SO-5183,status,DELIVERED,Delivered,standardised
+261,SO-5342,customer,david green,David Green,standardised
+261,SO-5342,country,US,United States,standardised
+261,SO-5342,qty,10 pcs,10,standardised
+261,SO-5342,status,PENDING,Pending,standardised
+262,SO-5024,country,united states,United States,standardised
+262,SO-5024,product,COTTON THROW BLANKET,Cotton Throw Blanket,standardised
+262,SO-5024,unit_price,45.00 USD,45.00,standardised
+263,SO-5226,email, leo.jones@example.com,leo.jones@example.com,standardised
+264,SO-5179,order_date,18.07.26,2026-07-18,standardised
+264,SO-5179,email,KAREN.REED@EXAMPLE.COM,karen.reed@example.com,standardised
+264,SO-5179,country,DE,Germany,standardised
+264,SO-5179,total,USD 39.00,39.00,standardised
+264,SO-5179,status,delivered,Delivered,standardised
+265,SO-5274,customer,MARIA EVANS,Maria Evans,standardised
+265,SO-5274,email,MARIA.EVANS@EXAMPLE.COM,maria.evans@example.com,standardised
+265,SO-5274,country,australia,Australia,standardised
+265,SO-5274,qty,10 pcs,10,standardised
+265,SO-5274,unit_price,45.00 USD,45.00,standardised
+266,SO-5346,order_date,17 Aug 2026,2026-08-17,standardised
+266,SO-5346,customer,paul jones,Paul Jones,standardised
+266,SO-5346,unit_price,$36.00,36.00,standardised
+267,SO-5103,email,OLGA.WOOD@EXAMPLE.COM,olga.wood@example.com,standardised
+267,SO-5103,country,U.K.,United Kingdom,standardised
+268,SO-5111,order_date,"October 20, 2026",2026-10-20,standardised
+269,SO-5120,order_date,20.11.26,2026-11-20,standardised
+269,SO-5120,customer,Alice  Evans,Alice Evans,standardised
+269,SO-5120,unit_price,$45.00,45.00,standardised
+269,SO-5120,total,,450.00,filled from qty x price
+270,SO-5389,order_date,46351,2026-11-25,standardised
+271,SO-5035,country,Germny,Germany,standardised
+271,SO-5035,qty,four,4,standardised
+271,SO-5035,total,$180.00,180.00,standardised
+272,,row,,,empty row removed
+273,SO-5101,order_date,02/09/2026,2026-09-02,standardised
+273,SO-5101,email,paul.owens @ example.com,paul.owens@example.com,standardised
+273,SO-5101,country,DE,Germany,standardised
+273,SO-5101,status,delivered,Delivered,standardised
+274,SO-5096,email,emma.wood @ example.com,emma.wood@example.com,standardised
+274,SO-5096,product,LED Desk Lamp  ,LED Desk Lamp,standardised
+274,SO-5096,total,,429.00,filled from qty x price
+274,SO-5096,status,DELIVERED,Delivered,standardised
+275,SO-5408,customer,"Jones, Olga",Olga Jones,standardised
+275,SO-5408,country,US,United States,standardised
+276,SO-5347,unit_price,$64.00,64.00,standardised
+276,SO-5347,status,pending,Pending,standardised
+277,SO-5371,row,,,duplicate removed
+278,SO-5338,order_date,16.09.26,2026-09-16,standardised
+278,SO-5338,country,germany,Germany,standardised
+278,SO-5338,total,,144.00,filled from qty x price
+279,SO-5059,order_date,19 Jul 2026,2026-07-19,standardised
+279,SO-5059,customer,emma moore,Emma Moore,standardised
+279,SO-5059,country,DE,Germany,standardised
+279,SO-5059,product, Notebook Pack of 5,Notebook Pack of 5,standardised
+279,SO-5059,qty,three,3,standardised
+279,SO-5059,unit_price,14.00 USD,14.00,standardised
+279,SO-5059,status,DELIVERED,Delivered,standardised
+280,SO-5334,order_date,46311,2026-10-16,standardised
+280,SO-5334,customer,"Irwin, Alice",Alice Irwin,standardised
+280,SO-5334,product,LED Desk Lamp  ,LED Desk Lamp,standardised
+280,SO-5334,status,Deliverd,Delivered,standardised
+281,SO-5022,order_date,27.10.26,2026-10-27,standardised
+281,SO-5022,unit_price,USD 45.00,45.00,standardised
+281,SO-5022,status,delivered,Delivered,standardised
+282,SO-5115,customer,"Nolan, Leo",Leo Nolan,standardised
+282,SO-5115,country,united states,United States,standardised
+282,SO-5115,unit_price,36.00 USD,36.00,standardised
+283,SO-5070,unit_price,64.00 USD,64.00,standardised
+283,SO-5070,status,pending,Pending,standardised
+284,,row,,,empty row removed
+285,SO-5356,order_date,29 Sep 2026,2026-09-29,standardised
+285,SO-5356,customer,"Adams, Carla",Carla Adams,standardised
+285,SO-5356,unit_price,64.00 USD,64.00,standardised
+285,SO-5356,status,DELIVERED,Delivered,standardised
+286,SO-5355,country,US,United States,standardised
+286,SO-5355,product,led desk lamp,LED Desk Lamp,standardised
+287,SO-5402,order_date,"October 15, 2026",2026-10-15,standardised
+287,SO-5402,total,USD 36.00,36.00,standardised
+288,SO-5222,customer,DAVID IRWIN,David Irwin,standardised
+288,SO-5222,product,cotton throw blanket,Cotton Throw Blanket,standardised
+288,SO-5222,total,,270.00,filled from qty x price
+288,SO-5222,status,Deliverd,Delivered,standardised
+289,SO-5126,customer,ROSA JONES,Rosa Jones,standardised
+289,SO-5126,email, rosa.jones@example.com,rosa.jones@example.com,standardised
+289,SO-5126,country,canada,Canada,standardised
+289,SO-5126,unit_price,$18.00,18.00,standardised
+290,SO-5255,order_date,17.08.26,2026-08-17,standardised
+290,SO-5255,customer,"King, Frank",Frank King,standardised
+290,SO-5255,country,USA,United States,standardised
+291,SO-5037,customer,leo owens,Leo Owens,standardised
+291,SO-5037,country,DE,Germany,standardised
+291,SO-5037,product,led desk lamp,LED Desk Lamp,standardised
+291,SO-5037,status,Return,Returned,standardised
+292,SO-5163,order_date,12.08.26,2026-08-12,standardised
+292,SO-5163,customer,"Clark, Karen",Karen Clark,standardised
+292,SO-5163,country,germany,Germany,standardised
+292,SO-5163,unit_price,36.00 USD,36.00,standardised
+293,SO-5249,order_date,12.09.26,2026-09-12,standardised
+293,SO-5249,email,OLGA.SCOTT@EXAMPLE.COM,olga.scott@example.com,standardised
+293,SO-5249,country,U.K.,United Kingdom,standardised
+293,SO-5249,unit_price,USD 64.00,64.00,standardised
+294,SO-5182,order_date,31 Oct 2026,2026-10-31,standardised
+294,SO-5182,customer,"King, Karen",Karen King,standardised
+294,SO-5182,total,USD 390.00,390.00,standardised
+294,SO-5182,status,Deliverd,Delivered,standardised
+295,SO-5128,order_date,"July 2, 2026",2026-07-02,standardised
+295,SO-5128,email, carla.clark@example.com,carla.clark@example.com,standardised
+295,SO-5128,country,australia,Australia,standardised
+295,SO-5128,unit_price,$39.00,39.00,standardised
+295,SO-5128,status,delivered,Delivered,standardised
+296,SO-5191,order_date,15.08.26,2026-08-15,standardised
+296,SO-5191,email, umar.perez@example.com,umar.perez@example.com,standardised
+296,SO-5191,country,USA,United States,standardised
+296,SO-5191,unit_price,$18.00,18.00,standardised
+297,SO-5150,order_date,09.11.26,2026-11-09,standardised
+297,SO-5150,email, david.evans@example.com,david.evans@example.com,standardised
+297,SO-5150,country,Germny,Germany,standardised
+297,SO-5150,status,CANCELLED,Cancelled,standardised
+298,SO-5294,order_date,46334,2026-11-08,standardised
+298,SO-5294,email,FRANK.FOSTER@EXAMPLE.COM,frank.foster@example.com,standardised
+298,SO-5294,country,australia,Australia,standardised
+299,SO-5195,country,DE,Germany,standardised
+299,SO-5195,total,,320.00,filled from qty x price
+300,SO-5300,order_date,"July 17, 2026",2026-07-17,standardised
+300,SO-5300,customer,KAREN PEREZ,Karen Perez,standardised
+300,SO-5300,country,USA,United States,standardised
+300,SO-5300,qty,two,2,standardised
+300,SO-5300,total,$90.00,90.00,standardised
+300,SO-5300,status,DELIVERED,Delivered,standardised
+301,SO-5150,row,,,duplicate removed
+302,SO-5303,country,AUS,Australia,standardised
+303,SO-5270,email,EMMA.IRWIN@EXAMPLE.COM,emma.irwin@example.com,standardised
+303,SO-5270,unit_price,$39.00,39.00,standardised
+303,SO-5270,status,pend.,Pending,standardised
+304,SO-5105,row,,,duplicate removed
+305,SO-5245,customer,ben foster,Ben Foster,standardised
+305,SO-5245,total,USD 180.00,180.00,standardised
+306,SO-5099,customer,Alice  Green,Alice Green,standardised
+306,SO-5099,product,LED  Desk  Lamp,LED Desk Lamp,standardised
+306,SO-5099,total,USD 39.00,39.00,standardised
+306,SO-5099,status,Deliverd,Delivered,standardised
+307,SO-5013,order_date,7 Sep 2026,2026-09-07,standardised
+307,SO-5013,country,USA,United States,standardised
+307,SO-5013,status,Deliverd,Delivered,standardised
+308,SO-5268,unit_price,45.00 USD,45.00,standardised
+308,SO-5268,total,,90.00,filled from qty x price
+309,SO-5275,row,,,duplicate removed
+310,SO-5084,order_date,08.09.26,2026-09-08,standardised
+310,SO-5084,product,steel water bottle,Steel Water Bottle,standardised
+310,SO-5084,unit_price,$18.00,18.00,standardised
+310,SO-5084,status,Deliverd,Delivered,standardised
+311,SO-5391,customer,alice adams,Alice Adams,standardised
+311,SO-5391,product,LAPTOP STAND,Laptop Stand,standardised
+311,SO-5391,status,pend.,Pending,standardised
+312,SO-5135,order_date,28/08/2026,2026-08-28,standardised
+312,SO-5135,customer,ines owens,Ines Owens,standardised
+312,SO-5135,email,ines.owens @ example.com,ines.owens@example.com,standardised
+312,SO-5135,qty,8 pcs,8,standardised
+312,SO-5135,total,,360.00,filled from qty x price
+312,SO-5135,status,Return,Returned,standardised
+313,SO-5382,status,Deliverd,Delivered,standardised
+314,SO-5376,email,NICK.ADAMS@EXAMPLE.COM,nick.adams@example.com,standardised
+314,SO-5376,product,travel backpack,Travel Backpack,standardised
+315,SO-5313,order_date,"November 13, 2026",2026-11-13,standardised
+315,SO-5313,customer,alice diaz,Alice Diaz,standardised
+315,SO-5313,email,alice.diaz @ example.com,alice.diaz@example.com,standardised
+315,SO-5313,country,australia,Australia,standardised
+315,SO-5313,qty,two,2,standardised
+315,SO-5313,total,,28.00,filled from qty x price
+316,SO-5158,product, Steel Water Bottle,Steel Water Bottle,standardised
+316,SO-5158,total,$216.00,216.00,standardised
+317,SO-5241,order_date,46232,2026-07-29,standardised
+317,SO-5241,email,carla.foster @ example.com,carla.foster@example.com,standardised
+317,SO-5241,unit_price,$39.00,39.00,standardised
+317,SO-5241,status,Return,Returned,standardised
+318,SO-5262,email,OLGA.GREEN@EXAMPLE.COM,olga.green@example.com,standardised
+318,SO-5262,total,USD 135.00,135.00,standardised
+318,SO-5262,status,DELIVERED,Delivered,standardised
+319,SO-5344,email,rosa.perez @ example.com,rosa.perez@example.com,standardised
+319,SO-5344,country,united kingdom,United Kingdom,standardised
+319,SO-5344,unit_price,$36.00,36.00,standardised
+320,SO-5125,order_date,17/07/2026,2026-07-17,standardised
+320,SO-5125,customer,frank clark,Frank Clark,standardised
+320,SO-5125,email, frank.clark@example.com,frank.clark@example.com,standardised
+320,SO-5125,country,Germny,Germany,standardised
+321,SO-5047,order_date,15 Nov 2026,2026-11-15,standardised
+321,SO-5047,customer,INES NOLAN,Ines Nolan,standardised
+321,SO-5047,product,STEEL WATER BOTTLE,Steel Water Bottle,standardised
+321,SO-5047,unit_price,18.00 USD,18.00,standardised
+321,SO-5047,total,,36.00,filled from qty x price
+321,SO-5047,status,CANCELLED,Cancelled,standardised
+322,SO-5074,order_date,27 Aug 2026,2026-08-27,standardised
+322,SO-5074,email,NICK.MOORE@EXAMPLE.COM,nick.moore@example.com,standardised
+322,SO-5074,country,united kingdom,United Kingdom,standardised
+322,SO-5074,qty,one,1,standardised
+322,SO-5074,unit_price,14.00 USD,14.00,standardised
+322,SO-5074,total,,14.00,filled from qty x price
+322,SO-5074,status,pend.,Pending,standardised
+323,SO-5397,row,,,duplicate removed
+324,SO-5018,order_date,"July 4, 2026",2026-07-04,standardised
+324,SO-5018,customer,"Turner, Umar",Umar Turner,standardised
+324,SO-5018,email,umar.turner @ example.com,umar.turner@example.com,standardised
+324,SO-5018,country,germany,Germany,standardised
+324,SO-5018,product, Notebook Pack of 5,Notebook Pack of 5,standardised
+324,SO-5018,unit_price,$14.00,14.00,standardised
+324,SO-5018,total,,28.00,filled from qty x price
+325,SO-5007,order_date,10 Nov 2026,2026-11-10,standardised
+326,SO-5285,order_date,06.10.26,2026-10-06,standardised
+326,SO-5285,country,united states,United States,standardised
+326,SO-5285,unit_price,$14.00,14.00,standardised
+327,,row,,,empty row removed
+328,SO-5054,customer,sam reed,Sam Reed,standardised
+329,,row,,,empty row removed
+330,SO-5055,order_date,46324,2026-10-29,standardised
+330,SO-5055,country,united kingdom,United Kingdom,standardised
+330,SO-5055,product,STEEL WATER BOTTLE,Steel Water Bottle,standardised
+330,SO-5055,unit_price,$18.00,18.00,standardised
+330,SO-5055,total,$72.00,72.00,standardised
+331,SO-5014,customer,carla owens,Carla Owens,standardised
+331,SO-5014,email,carla.owens @ example.com,carla.owens@example.com,standardised
+331,SO-5014,unit_price,USD 18.00,18.00,standardised
+331,SO-5014,status,CANCELLED,Cancelled,standardised
+332,,row,,,empty row removed
+333,SO-5288,customer,FRANK ADAMS,Frank Adams,standardised
+333,SO-5288,country,CA,Canada,standardised
+333,SO-5288,unit_price,USD 18.00,18.00,standardised
+333,SO-5288,total,,54.00,filled from qty x price
+334,SO-5235,order_date,"September 24, 2026",2026-09-24,standardised
+334,SO-5235,customer,olga reed,Olga Reed,standardised
+334,SO-5235,country,DE,Germany,standardised
+334,SO-5235,total,$195.00,195.00,standardised
+335,SO-5011,country,united states,United States,standardised
+335,SO-5011,total,USD 90.00,90.00,standardised
+335,SO-5011,status,Return,Returned,standardised
+336,SO-5190,unit_price,36.00 USD,36.00,standardised
+336,SO-5190,status,returned,Returned,standardised
+337,SO-5033,order_date,3 Jul 2026,2026-07-03,standardised
+337,SO-5033,total,USD 128.00,128.00,standardised
+338,SO-5419,email,LEO.DIAZ@EXAMPLE.COM,leo.diaz@example.com,standardised
+338,SO-5419,unit_price,USD 45.00,45.00,standardised
+338,SO-5419,status,Deliverd,Delivered,standardised
+339,SO-5387,order_date,46312,2026-10-17,standardised
+339,SO-5387,total,$54.00,54.00,standardised
+340,SO-5142,order_date,11/08/2026,2026-08-11,standardised
+340,SO-5142,customer,DAVID HUGHES,David Hughes,standardised
+340,SO-5142,product,Laptop  Stand,Laptop Stand,standardised
+341,SO-5199,order_date,"August 21, 2026",2026-08-21,standardised
+341,SO-5199,customer,carla scott,Carla Scott,standardised
+341,SO-5199,product,steel water bottle,Steel Water Bottle,standardised
+342,SO-5388,unit_price,39.00 USD,39.00,standardised
+342,SO-5388,total,$39.00,39.00,standardised
+342,SO-5388,status,pend.,Pending,standardised
+343,SO-5368,order_date,14.11.26,2026-11-14,standardised
+343,SO-5368,email,TINA.SCOTT@EXAMPLE.COM,tina.scott@example.com,standardised
+343,SO-5368,country,CA,Canada,standardised
+343,SO-5368,product,Steel  Water  Bottle,Steel Water Bottle,standardised
+344,SO-5139,order_date,23.09.26,2026-09-23,standardised
+344,SO-5139,product,LED  Desk  Lamp,LED Desk Lamp,standardised
+344,SO-5139,unit_price,39.00 USD,39.00,standardised
+344,SO-5139,total,USD 78.00,78.00,standardised
+345,SO-5051,order_date,46325,2026-10-30,standardised
+345,SO-5051,country,CANADA,Canada,standardised
+345,SO-5051,qty,four,4,standardised
+345,SO-5051,unit_price,USD 64.00,64.00,standardised
+345,SO-5051,status,pending,Pending,standardised
+346,SO-5394,order_date,22.07.26,2026-07-22,standardised
+346,SO-5394,qty,11 pcs,11,standardised
+346,SO-5394,unit_price,USD 18.00,18.00,standardised
+347,SO-5207,customer,frank turner,Frank Turner,standardised
+348,SO-5370,order_date,27 Aug 2026,2026-08-27,standardised
+348,SO-5370,country,Germny,Germany,standardised
+348,SO-5370,product,TRAVEL BACKPACK,Travel Backpack,standardised
+348,SO-5370,status,CANCELLED,Cancelled,standardised
+349,SO-5192,order_date,16/11/2026,2026-11-16,standardised
+349,SO-5192,customer,ben nolan,Ben Nolan,standardised
+349,SO-5192,country,united kingdom,United Kingdom,standardised
+349,SO-5192,product,Laptop  Stand,Laptop Stand,standardised
+349,SO-5192,status,pending,Pending,standardised
+350,SO-5031,row,,,duplicate removed
+351,SO-5083,order_date,17/11/2026,2026-11-17,standardised
+351,SO-5083,customer, Tina Scott,Tina Scott,standardised
+351,SO-5083,country,canada,Canada,standardised
+351,SO-5083,product,NOTEBOOK PACK OF 5,Notebook Pack of 5,standardised
+351,SO-5083,total,,56.00,filled from qty x price
+351,SO-5083,status,Deliverd,Delivered,standardised
+352,SO-5075,row,,,duplicate removed
+353,SO-5079,row,,,duplicate removed
+354,SO-5002,country,CA,Canada,standardised
+354,SO-5002,qty,one,1,standardised
+354,SO-5002,unit_price,64.00 USD,64.00,standardised
+355,SO-5264,order_date,23 Jul 2026,2026-07-23,standardised
+355,SO-5264,customer, Frank Green,Frank Green,standardised
+355,SO-5264,email,FRANK.GREEN@EXAMPLE.COM,frank.green@example.com,standardised
+355,SO-5264,country,U.S.,United States,standardised
+355,SO-5264,unit_price,USD 39.00,39.00,standardised
+355,SO-5264,status,Deliverd,Delivered,standardised
+356,SO-5147,row,,,duplicate removed
+357,SO-5244,order_date,"July 9, 2026",2026-07-09,standardised
+358,SO-5003,order_date,11.09.26,2026-09-11,standardised
+358,SO-5003,customer,"Owens, Paul",Paul Owens,standardised
+358,SO-5003,unit_price,USD 64.00,64.00,standardised
+358,SO-5003,total,$192.00,192.00,standardised
+358,SO-5003,status,DELIVERED,Delivered,standardised
+359,SO-5053,order_date,"September 12, 2026",2026-09-12,standardised
+359,SO-5053,customer,"Reed, Leo",Leo Reed,standardised
+359,SO-5053,unit_price,14.00 USD,14.00,standardised
+359,SO-5053,status,Deliverd,Delivered,standardised
+360,SO-5320,order_date,28 Sep 2026,2026-09-28,standardised
+361,SO-5220,order_date,"August 6, 2026",2026-08-06,standardised
+361,SO-5220,customer,umar owens,Umar Owens,standardised
+361,SO-5220,total,,225.00,filled from qty x price
+361,SO-5220,status,delivered,Delivered,standardised
+362,SO-5189,order_date,19 Nov 2026,2026-11-19,standardised
+362,SO-5189,customer, Frank Jones,Frank Jones,standardised
+362,SO-5189,country,united kingdom,United Kingdom,standardised
+362,SO-5189,product, LED Desk Lamp,LED Desk Lamp,standardised
+362,SO-5189,unit_price,$39.00,39.00,standardised
+362,SO-5189,status,canceled,Cancelled,standardised
+363,SO-5019,order_date,18/08/2026,2026-08-18,standardised
+363,SO-5019,customer,olga jones,Olga Jones,standardised
+363,SO-5019,product,NOTEBOOK PACK OF 5,Notebook Pack of 5,standardised
+363,SO-5019,total,,70.00,filled from qty x price
+364,SO-5330,country,DE,Germany,standardised
+364,SO-5330,unit_price,USD 64.00,64.00,standardised
+364,SO-5330,status,DELIVERED,Delivered,standardised
+365,SO-5048,order_date,22.10.26,2026-10-22,standardised
+365,SO-5048,email, paul.evans@example.com,paul.evans@example.com,standardised
+365,SO-5048,total,$36.00,36.00,standardised
+365,SO-5048,status,delivered,Delivered,standardised
+366,SO-5009,order_date,04/09/2026,2026-09-04,standardised
+366,SO-5009,product,COTTON THROW BLANKET,Cotton Throw Blanket,standardised
+367,SO-5121,order_date,25/08/2026,2026-08-25,standardised
+367,SO-5121,customer, Frank Perez,Frank Perez,standardised
+367,SO-5121,country,Germny,Germany,standardised
+368,SO-5166,country,CANADA,Canada,standardised
+368,SO-5166,product,STEEL WATER BOTTLE,Steel Water Bottle,standardised
+369,SO-5080,order_date,13/09/2026,2026-09-13,standardised
+369,SO-5080,email,gina.nolan @ example.com,gina.nolan@example.com,standardised
+369,SO-5080,country,germany,Germany,standardised
+370,SO-5041,order_date,14 Jul 2026,2026-07-14,standardised
+370,SO-5041,country,U.S.,United States,standardised
+370,SO-5041,unit_price,$64.00,64.00,standardised
+371,SO-5298,country,united kingdom,United Kingdom,standardised
+371,SO-5298,product,LED Desk Lamp  ,LED Desk Lamp,standardised
+372,SO-5317,order_date,"August 8, 2026",2026-08-08,standardised
+372,SO-5317,product, Cotton Throw Blanket,Cotton Throw Blanket,standardised
+372,SO-5317,status,RETURNED,Returned,standardised
+373,SO-5102,customer,ines lewis,Ines Lewis,standardised
+373,SO-5102,country,germany,Germany,standardised
+373,SO-5102,unit_price,USD 18.00,18.00,standardised
+373,SO-5102,total,,72.00,filled from qty x price
+373,SO-5102,status,delivered,Delivered,standardised
+374,SO-5250,product,Laptop  Stand,Laptop Stand,standardised
+374,SO-5250,status,DELIVERED,Delivered,standardised
+375,SO-5193,email,JACK.SCOTT@EXAMPLE.COM,jack.scott@example.com,standardised
+375,SO-5193,unit_price,45.00 USD,45.00,standardised
+375,SO-5193,status,delivered,Delivered,standardised
+376,SO-5098,order_date,"July 4, 2026",2026-07-04,standardised
+376,SO-5098,customer,david wood,David Wood,standardised
+376,SO-5098,country,US,United States,standardised
+376,SO-5098,unit_price,39.00 USD,39.00,standardised
+376,SO-5098,total,,156.00,filled from qty x price
+376,SO-5098,status,pend.,Pending,standardised
+377,SO-5392,customer,"Foster, Carla",Carla Foster,standardised
+378,SO-5414,order_date,46286,2026-09-21,standardised
+378,SO-5414,email,TINA.REED@EXAMPLE.COM,tina.reed@example.com,standardised
+378,SO-5414,product,steel water bottle,Steel Water Bottle,standardised
+378,SO-5414,total,$54.00,54.00,standardised
+378,SO-5414,status,pend.,Pending,standardised
+379,SO-5256,row,,,duplicate removed
+380,SO-5230,row,,,duplicate removed
+381,SO-5113,order_date,29/10/2026,2026-10-29,standardised
+381,SO-5113,email,GINA.OWENS@EXAMPLE.COM,gina.owens@example.com,standardised
+381,SO-5113,country,USA,United States,standardised
+381,SO-5113,unit_price,$36.00,36.00,standardised
+381,SO-5113,status,delivered,Delivered,standardised
+382,SO-5386,order_date,"August 23, 2026",2026-08-23,standardised
+382,SO-5386,customer,ALICE OWENS,Alice Owens,standardised
+382,SO-5386,email,ALICE.OWENS@EXAMPLE.COM,alice.owens@example.com,standardised
+382,SO-5386,country,U.S.,United States,standardised
+382,SO-5386,qty,8 pcs,8,standardised
+382,SO-5386,total,$312.00,312.00,standardised
+382,SO-5386,status,DELIVERED,Delivered,standardised
+383,SO-5357,unit_price,USD 39.00,39.00,standardised
+384,SO-5297,order_date,26/10/2026,2026-10-26,standardised
+384,SO-5297,customer,"Green, David",David Green,standardised
+384,SO-5297,country,united states,United States,standardised
+384,SO-5297,qty,10 pcs,10,standardised
+384,SO-5297,total,,360.00,filled from qty x price
+384,SO-5297,status,PENDING,Pending,standardised
+385,SO-5211,order_date,46226,2026-07-23,standardised
+385,SO-5211,customer,PAUL OWENS,Paul Owens,standardised
+385,SO-5211,email,paul.owens @ example.com,paul.owens@example.com,standardised
+385,SO-5211,country,united states,United States,standardised
+385,SO-5211,unit_price,36.00 USD,36.00,standardised
+386,SO-5209,order_date,46309,2026-10-14,standardised
+386,SO-5209,customer,UMAR PEREZ,Umar Perez,standardised
+386,SO-5209,country,UK,United Kingdom,standardised
+387,SO-5309,email,paul.clark @ example.com,paul.clark@example.com,standardised
+387,SO-5309,status,Deliverd,Delivered,standardised
+388,SO-5283,row,,,duplicate removed
+390,SO-5165,order_date,04/11/2026,2026-11-04,standardised
+390,SO-5165,customer,BEN FOSTER,Ben Foster,standardised
+390,SO-5165,country,DE,Germany,standardised
+391,,row,,,empty row removed
+392,SO-5278,order_date,46252,2026-08-18,standardised
+392,SO-5278,country,australia,Australia,standardised
+392,SO-5278,total,USD 640.00,640.00,standardised
+393,SO-5221,email,emma.turner @ example.com,emma.turner@example.com,standardised
+393,SO-5221,country,U.K.,United Kingdom,standardised
+393,SO-5221,product,laptop stand,Laptop Stand,standardised
+393,SO-5221,qty,two,2,standardised
+393,SO-5221,total,,72.00,filled from qty x price
+393,SO-5221,status,DELIVERED,Delivered,standardised
+394,SO-5226,row,,,duplicate removed
+395,SO-5415,customer,Gina  Clark,Gina Clark,standardised
+395,SO-5415,unit_price,64.00 USD,64.00,standardised
+395,SO-5415,status,delivered,Delivered,standardised
+396,,row,,,empty row removed
+397,SO-5314,country,US,United States,standardised
+397,SO-5314,total,,18.00,filled from qty x price
+398,SO-5411,customer,David  Evans,David Evans,standardised
+398,SO-5411,email,DAVID.EVANS@EXAMPLE.COM,david.evans@example.com,standardised
+398,SO-5411,country,canada,Canada,standardised
+398,SO-5411,unit_price,$14.00,14.00,standardised
+398,SO-5411,total,USD 84.00,84.00,standardised
+399,SO-5225,email, gina.reed@example.com,gina.reed@example.com,standardised
+399,SO-5225,country,DE,Germany,standardised
+399,SO-5225,qty,three,3,standardised
+399,SO-5225,unit_price,USD 64.00,64.00,standardised
+399,SO-5225,total,,192.00,filled from qty x price
+400,SO-5174,order_date,15/10/2026,2026-10-15,standardised
+400,SO-5174,country,Germny,Germany,standardised
+400,SO-5174,qty,two,2,standardised
+400,SO-5174,unit_price,$39.00,39.00,standardised
+400,SO-5174,total,$78.00,78.00,standardised
+401,SO-5141,order_date,"October 4, 2026",2026-10-04,standardised
+401,SO-5141,email,carla.perez @ example.com,carla.perez@example.com,standardised
+401,SO-5141,country,canada,Canada,standardised
+401,SO-5141,status,delivered,Delivered,standardised
+402,SO-5171,order_date,46229,2026-07-26,standardised
+403,SO-5085,order_date,21.10.26,2026-10-21,standardised
+403,SO-5085,customer,CARLA FOSTER,Carla Foster,standardised
+403,SO-5085,email, carla.foster@example.com,carla.foster@example.com,standardised
+403,SO-5085,unit_price,USD 14.00,14.00,standardised
+404,SO-5213,order_date,16 Nov 2026,2026-11-16,standardised
+404,SO-5213,unit_price,14.00 USD,14.00,standardised
+404,SO-5213,total,$56.00,56.00,standardised
+404,SO-5213,status,Deliverd,Delivered,standardised
+405,SO-5385,row,,,duplicate removed
+406,SO-5261,order_date,3 Oct 2026,2026-10-03,standardised
+406,SO-5261,customer,"Evans, Nick",Nick Evans,standardised
+406,SO-5261,product,LAPTOP STAND,Laptop Stand,standardised
+406,SO-5261,total,USD 72.00,72.00,standardised
+407,SO-5001,order_date,14 Jul 2026,2026-07-14,standardised
+407,SO-5001,unit_price,USD 45.00,45.00,standardised
+407,SO-5001,total,USD 135.00,135.00,standardised
+408,SO-5181,customer,emma reed,Emma Reed,standardised
+408,SO-5181,email,emma.reed @ example.com,emma.reed@example.com,standardised
+408,SO-5181,country,CA,Canada,standardised
+408,SO-5181,unit_price,45.00 USD,45.00,standardised
+408,SO-5181,status,Deliverd,Delivered,standardised
+409,SO-5212,order_date,17.10.26,2026-10-17,standardised
+409,SO-5212,country,AUS,Australia,standardised
+409,SO-5212,unit_price,$18.00,18.00,standardised
+409,SO-5212,status,delivered,Delivered,standardised
+410,SO-5087,row,,,duplicate removed
+411,SO-5393,order_date,"August 9, 2026",2026-08-09,standardised
+411,SO-5393,customer,"Adams, Nick",Nick Adams,standardised
+411,SO-5393,email,nick.adams @ example.com,nick.adams@example.com,standardised
+411,SO-5393,qty,12 pcs,12,standardised
+411,SO-5393,total,$216.00,216.00,standardised
+412,SO-5322,order_date,46240,2026-08-06,standardised
+412,SO-5322,unit_price,14.00 USD,14.00,standardised
+412,SO-5322,total,USD 84.00,84.00,standardised
+413,SO-5304,row,,,duplicate removed
+414,SO-5375,order_date,"November 26, 2026",2026-11-26,standardised
+414,SO-5375,customer,PAUL PEREZ,Paul Perez,standardised
+414,SO-5375,status,delivered,Delivered,standardised
+415,SO-5151,product,TRAVEL BACKPACK,Travel Backpack,standardised
+416,SO-5321,customer,HENRY DIAZ,Henry Diaz,standardised
+416,SO-5321,status,delivered,Delivered,standardised
+417,SO-5281,order_date,46287,2026-09-22,standardised
+417,SO-5281,product,TRAVEL BACKPACK,Travel Backpack,standardised
+417,SO-5281,unit_price,USD 64.00,64.00,standardised
+417,SO-5281,status,cancel,Cancelled,standardised
+418,SO-5379,qty,two,2,standardised
+418,SO-5379,unit_price,39.00 USD,39.00,standardised
+418,SO-5379,status,DELIVERED,Delivered,standardised
+419,SO-5373,order_date,"November 27, 2026",2026-11-27,standardised
+419,SO-5373,country,australia,Australia,standardised
+420,SO-5068,row,,,duplicate removed
+421,SO-5327,row,,,duplicate removed
+422,SO-5043,order_date,22 Jul 2026,2026-07-22,standardised
+422,SO-5043,customer,"Reed, Gina",Gina Reed,standardised
+422,SO-5043,qty,six,6,standardised
+422,SO-5043,status,PENDING,Pending,standardised
+423,SO-5104,customer,Tina  Perez,Tina Perez,standardised
+424,SO-5371,row,,,duplicate removed
+425,SO-5323,customer,olga diaz,Olga Diaz,standardised
+425,SO-5323,country,Austrailia,Australia,standardised
+425,SO-5323,unit_price,$39.00,39.00,standardised
+426,SO-5217,customer, Maria Evans,Maria Evans,standardised
+426,SO-5217,country,AUS,Australia,standardised
+426,SO-5217,product, Travel Backpack,Travel Backpack,standardised
+427,SO-5310,order_date,22 Nov 2026,2026-11-22,standardised
+427,SO-5310,email,ALICE.JONES@EXAMPLE.COM,alice.jones@example.com,standardised
+427,SO-5310,unit_price,$45.00,45.00,standardised
+427,SO-5310,total,,315.00,filled from qty x price
+428,SO-5175,total,,18.00,filled from qty x price
+429,SO-5020,order_date,"August 14, 2026",2026-08-14,standardised
+429,SO-5020,customer,"Scott, Karen",Karen Scott,standardised
+430,SO-5216,email,olga.turner @ example.com,olga.turner@example.com,standardised
+430,SO-5216,unit_price,64.00 USD,64.00,standardised
+431,SO-5006,row,,,duplicate removed
+432,SO-5232,order_date,5 Nov 2026,2026-11-05,standardised
+432,SO-5232,status,canceled,Cancelled,standardised
+433,SO-5034,customer,paul baker,Paul Baker,standardised
+433,SO-5034,country,US,United States,standardised
+433,SO-5034,unit_price,18.00 USD,18.00,standardised
+433,SO-5034,status,delivered,Delivered,standardised
+434,SO-5234,order_date,13/07/2026,2026-07-13,standardised
+434,SO-5234,customer,"Foster, Nick",Nick Foster,standardised
+435,SO-5116,country,australia,Australia,standardised
+435,SO-5116,total,,78.00,filled from qty x price
+435,SO-5116,status,delivered,Delivered,standardised
+436,SO-5034,row,,,duplicate removed
+437,SO-5295,order_date,08.08.26,2026-08-08,standardised
+437,SO-5295,product,Travel  Backpack,Travel Backpack,standardised
+438,SO-5269,order_date,30 Oct 2026,2026-10-30,standardised
+438,SO-5269,customer,Henry Foster  ,Henry Foster,standardised
+438,SO-5269,email,HENRY.FOSTER@EXAMPLE.COM,henry.foster@example.com,standardised
+438,SO-5269,country,AUS,Australia,standardised
+438,SO-5269,product,Laptop Stand  ,Laptop Stand,standardised
+438,SO-5269,unit_price,36.00 USD,36.00,standardised
+438,SO-5269,status,delivered,Delivered,standardised
+439,SO-5396,country,U.K.,United Kingdom,standardised
+439,SO-5396,status,returned,Returned,standardised
+441,SO-5364,order_date,"October 23, 2026",2026-10-23,standardised
+441,SO-5364,product,STEEL WATER BOTTLE,Steel Water Bottle,standardised
+441,SO-5364,status,Deliverd,Delivered,standardised
+442,SO-5325,order_date,13 Sep 2026,2026-09-13,standardised
+442,SO-5325,product, Notebook Pack of 5,Notebook Pack of 5,standardised
+443,SO-5186,order_date,22.09.26,2026-09-22,standardised
+443,SO-5186,customer,"Adams, Carla",Carla Adams,standardised
+443,SO-5186,unit_price,USD 39.00,39.00,standardised
+444,SO-5180,customer,MARIA JONES,Maria Jones,standardised
+444,SO-5180,total,,140.00,filled from qty x price
+445,SO-5207,row,,,duplicate removed
+446,SO-5279,order_date,11 Aug 2026,2026-08-11,standardised
+446,SO-5279,email, henry.nolan@example.com,henry.nolan@example.com,standardised
+446,SO-5279,total,USD 156.00,156.00,standardised
+446,SO-5279,status,pending,Pending,standardised
+447,SO-5413,order_date,46327,2026-11-01,standardised
+447,SO-5413,email,gina.moore @ example.com,gina.moore@example.com,standardised
+447,SO-5413,product,cotton throw blanket,Cotton Throw Blanket,standardised
+447,SO-5413,total,$135.00,135.00,standardised
+448,SO-5363,order_date,46222,2026-07-19,standardised
+448,SO-5363,country,canada,Canada,standardised
+449,SO-5401,order_date,01.08.26,2026-08-01,standardised
+449,SO-5401,country,AUS,Australia,standardised
+449,SO-5401,unit_price,$18.00,18.00,standardised
+449,SO-5401,total,,72.00,filled from qty x price
+449,SO-5401,status,delivered,Delivered,standardised
+450,SO-5177,order_date,"November 11, 2026",2026-11-11,standardised
+450,SO-5177,customer, Paul Nolan,Paul Nolan,standardised
+450,SO-5177,unit_price,USD 14.00,14.00,standardised
+451,SO-5315,country,Germny,Germany,standardised
+451,SO-5315,unit_price,36.00 USD,36.00,standardised
+451,SO-5315,total,$108.00,108.00,standardised
+452,SO-5044,row,,,duplicate removed
+453,SO-5403,row,,,duplicate removed
+454,SO-5400,customer,"Moore, Frank",Frank Moore,standardised
+454,SO-5400,email,FRANK.MOORE@EXAMPLE.COM,frank.moore@example.com,standardised
+454,SO-5400,country,U.S.,United States,standardised
+455,SO-5236,order_date,"September 13, 2026",2026-09-13,standardised
+455,SO-5236,customer,"Green, Nick",Nick Green,standardised
+455,SO-5236,country,Germny,Germany,standardised
+456,SO-5252,customer,david green,David Green,standardised
+456,SO-5252,product,notebook pack of 5,Notebook Pack of 5,standardised
+456,SO-5252,unit_price,14.00 USD,14.00,standardised
+457,SO-5108,customer,david foster,David Foster,standardised
+457,SO-5108,email,david.foster @ example.com,david.foster@example.com,standardised
+457,SO-5108,country,australia,Australia,standardised
+457,SO-5108,total,$45.00,45.00,standardised
+458,SO-5328,row,,,duplicate removed
+459,SO-5312,order_date,20 Sep 2026,2026-09-20,standardised
+459,SO-5312,product,laptop stand,Laptop Stand,standardised
+460,SO-5224,country,Untied Kingdom,United Kingdom,standardised
+460,SO-5224,unit_price,36.00 USD,36.00,standardised
+460,SO-5224,status,Return,Returned,standardised
+461,SO-5095,product,LED DESK LAMP,LED Desk Lamp,standardised
+461,SO-5095,total,,195.00,filled from qty x price
+462,SO-5017,row,,,duplicate removed
+463,SO-5259,order_date,27 Oct 2026,2026-10-27,standardised
+463,SO-5259,customer,olga owens,Olga Owens,standardised
+463,SO-5259,total,,42.00,filled from qty x price
+464,SO-5280,order_date,27.10.26,2026-10-27,standardised
+464,SO-5280,qty,six,6,standardised
+464,SO-5280,unit_price,45.00 USD,45.00,standardised
+464,SO-5280,status,canceled,Cancelled,standardised
+465,SO-5390,customer,"Moore, Leo",Leo Moore,standardised
+465,SO-5390,unit_price,18.00 USD,18.00,standardised
+465,SO-5390,total,,90.00,filled from qty x price
+466,SO-5054,row,,,duplicate removed
+467,SO-5301,order_date,19 Sep 2026,2026-09-19,standardised
+467,SO-5301,email,ben.moore @ example.com,ben.moore@example.com,standardised
+467,SO-5301,country,canada,Canada,standardised
+467,SO-5301,product,Steel Water Bottle  ,Steel Water Bottle,standardised
+467,SO-5301,unit_price,USD 18.00,18.00,standardised
+468,SO-5359,unit_price,USD 45.00,45.00,standardised
+468,SO-5359,status,DELIVERED,Delivered,standardised
+469,SO-5399,customer,TINA NOLAN,Tina Nolan,standardised
+469,SO-5399,country,DE,Germany,standardised

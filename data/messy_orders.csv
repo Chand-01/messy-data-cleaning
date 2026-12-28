@@ -1,0 +1,469 @@
+﻿Order ID ,order date,CUSTOMER,E-mail,Country,Product Name,Qty.,Unit Price,Total ,status
+SO-5324,46227,rosa owens, rosa.owens@example.com,canada,Travel Backpack,1,USD 64.00,USD 64.00,Deliverd
+SO-5006,46204,Ines King,INES.KING@EXAMPLE.COM,Germany,Laptop Stand,8,36.00,288.00,pending
+SO-5273,"August 15, 2026",Umar Owens,umar.owens@example.com,Australia,steel water bottle,4,18.00,$72.00,Deliverd
+SO-5075,06/07/2026,Karen Nolan  ,karen.nolan@example.com,United Kingdom,Travel Backpack,two,USD 64.00,128.00,Delivered
+SO-5118,26.11.26,Maria Lewis,maria.lewis @ example.com,Australia,LED Desk Lamp,10,39.00,390.00,DELIVERED
+SO-5026,"November 18, 2026",David Owens,DAVID.OWENS@EXAMPLE.COM,germany,Steel Water Bottle,6,18.00,108.00,Delivered
+SO-5130,46272,NICK LEWIS,nick.lewis @ example.com,Germany,led desk lamp,4,39.00,156.00,Delivered
+SO-5105,,Maria Adams,maria.adams@example.com,Untied Kingdom,Cotton Throw Blanket,6,45.00,270.00,Delivered
+SO-5395,46326,Jack Irwin,jack.irwin@example.com,germany,Notebook Pack of 5,1,14.00,14.00,Cancelled
+SO-5114,23/09/2026,Alice Diaz,alice.diaz@example.com,Untied Kingdom,LED Desk Lamp,3,39.00,117.00,cancel
+SO-5155,2026-08-19,Rosa Moore,rosa.moore@example.com,Canada,LED DESK LAMP,3,39.00,117.00,delivered
+SO-5248,46294,Sam Wood,sam.wood@example.com,Austrailia,Notebook Pack of 5,5,14.00 USD,70.00,DELIVERED
+SO-5145,2026-08-07,David Clark,david.clark@example.com,United States,LED  Desk  Lamp,5,$39.00,195.00,Cancelled
+SO-5307,"August 27, 2026",Alice Clark,alice.clark@example.com,Germany,LED Desk Lamp,7,USD 39.00,273.00,Pending
+SO-5004,2026-07-20,Umar Wood,umar.wood@example.com,United Kingdom,LED Desk Lamp,8 pcs,39.00 USD,312.00,delivered
+SO-5247,12 Jul 2026,ALICE WOOD,alice.wood@example.com,United States,COTTON THROW BLANKET,two,45.00,90.00,delivered
+SO-5077,27 Jul 2026,"Irwin, Jack",jack.irwin@example.com,United States,Travel Backpack,1,64.00,64.00,Delivered
+SO-5110,27/07/2026,Nick King,nick.king@example.com,Canada,Travel Backpack,1,64.00,64.00,delivered
+SO-5021,46248,Sam Irwin,SAM.IRWIN@EXAMPLE.COM,Austrailia,Travel  Backpack,4,64.00,256.00,PENDING
+SO-5196,24.07.26,EMMA PEREZ,emma.perez@example.com,DE,Laptop Stand,four,36.00,144.00,Pending
+SO-5233,2026-08-21,Alice  Owens, alice.owens@example.com,united states,LED Desk Lamp,5,39.00 USD,195.00,returned
+SO-5223,2026-07-27,LEO FOSTER,leo.foster@example.com,Australia,Laptop Stand,8,USD 36.00,$288.00,Deliverd
+SO-5341,6 Nov 2026,paul moore,paul.moore@example.com,US,Travel Backpack,10,64.00,640.00,Deliverd
+SO-5032,2026-10-13,Nick Owens,nick.owens@example.com,germany,Travel Backpack,3,64.00,192.00,Delivered
+SO-5291,2026-11-05,"Moore, Leo",leo.moore@example.com,Canada,Laptop Stand,3,36.00,,Deliverd
+SO-5076,08/09/2026,Olga Baker,olga.baker@example.com,United Kingdom,Notebook Pack of 5,5,14.00,70.00,Deliverd
+SO-5366,2026-11-16,Henry Moore,henry.moore@example.com,canada,Travel Backpack,3,64.00,192.00,delivered
+,,,,,,,,,
+SO-5178,2026-09-27,carla lewis,carla.lewis@example.com,DE,Travel Backpack,two,$64.00,USD 128.00,Pending
+SO-5039,01/08/2026,Rosa Turner,rosa.turner@example.com,Germany,LED Desk Lamp,six,39.00,,Delivered
+SO-5156,05/10/2026,Tina Jones,tina.jones@example.com,Germany,LED Desk Lamp  ,1,39.00,39.00,Delivered
+SO-5403,2026-11-09,CARLA JONES,carla.jones@example.com,Canada,LED Desk Lamp,10,$39.00,390.00,delivered
+SO-5332,46233,Frank Clark,frank.clark@example.com,CANADA,Travel Backpack,6,64.00,,Delivered
+SO-5188,2026-07-02,David Perez,david.perez@example.com,United Kingdom,Notebook Pack of 5,1,$14.00,$14.00,Returned
+SO-5369,2026-07-07,Paul Scott,paul.scott@example.com,Canada,Cotton Throw Blanket,5,45.00,225.00,Deliverd
+SO-5349,20.09.26,SAM GREEN,sam.green @ example.com,United States,Notebook Pack of 5,2,14.00,28.00,Delivered
+SO-5395,46326,Jack Irwin,jack.irwin@example.com,germany,Notebook Pack of 5,1,14.00,14.00,Cancelled
+SO-5256,46212,Leo Green,leo.green@example.com,canada,cotton throw blanket,2,45.00,90.00,Delivered
+SO-5417,"July 28, 2026",Maria Nolan,maria.nolan@example.com,united states,Steel Water Bottle,two,$18.00,36.00,PENDING
+SO-5138,2026-07-19,Tina Evans,tina.evans@example.com,Australia,Notebook Pack of 5,8,14.00,112.00,delivered
+SO-5409,2026-07-28,Olga Owens,OLGA.OWENS@EXAMPLE.COM,UK,Laptop Stand,3,36.00,108.00,Delivered
+SO-5412,2026-07-05,jack irwin,jack.irwin@example.com,Canada,Cotton Throw Blanket,12,45.00,540.00,DELIVERED
+SO-5159,46307,Karen  Hughes,karen.hughes@example.com,Canada,Laptop Stand,two,36.00,USD 72.00,delivered
+SO-5374,18/09/2026,Olga  Diaz,olga.diaz @ example.com,Untied Kingdom,Steel Water Bottle,4,$18.00,72.00,Delivered
+SO-5348,2026-09-08,leo adams,leo.adams@example.com,United Kingdom,Steel Water Bottle,3,18.00,54.00,canceled
+SO-5260,2026-10-17,Olga Foster,olga.foster@example.com,Australia,Laptop Stand,11,36.00,,Cancelled
+SO-5228,46255,Umar Nolan,umar.nolan@example.com,Australia,Travel Backpack,-3,64.00,,Pending
+SO-5254,11.09.26,Tina Owens,TINA.OWENS@EXAMPLE.COM,Germany,Notebook Pack of 5,2,14.00 USD,28.00,Cancelled
+SO-5027,17 Nov 2026,GINA GREEN,gina.green@example.com,Germany,Steel Water Bottle,1,18.00,18.00,Returned
+SO-5277,2026-09-29,ben evans,ben.evans@example.com,germany,LED Desk Lamp,8 pcs,39.00,312.00,Deliverd
+SO-5068,2026-08-21,"Jones, Sam",sam.jones@example.com,Untied Kingdom,Travel Backpack,5,64.00,320.00,DELIVERED
+SO-5107,30/08/2026,"Baker, Carla",carla.baker@example.com,AUS,Steel Water Bottle,4,18.00,,RETURNED
+SO-5420,2026-11-03,Henry Reed,henry.reed@example.com,Germany,Notebook Pack of 5,two,14.00 USD,$28.00,Cancelled
+SO-5157,2026-11-10,Gina Diaz,gina.diaz @ example.com,United States,Laptop Stand,10,36.00,360.00,Delivered
+SO-5263,2026-09-03,Alice Wood,alice.wood@example.com,Germany,Laptop Stand,2,$36.00,72.00,Deliverd
+SO-5147,29/07/2026,DAVID OWENS,david.owens@example.com,United Kingdom,Travel Backpack,4,64.00,256.00,Delivered
+SO-5040,46353,"Perez, David",david.perez@example.com,Australia,Laptop Stand,12,36.00,,PENDING
+SO-5010,46332,"Clark, Ben",ben.clark@example.com,Germany,LED Desk Lamp,6,39.00,234.00,DELIVERED
+SO-5197,2026-07-17,Sam Lewis,sam.lewis @ example.com,US,Notebook Pack of 5,9 pcs,14.00,126.00,Delivered
+SO-5049,27.08.26,Sam Wood,sam.wood@example.com,united kingdom,LED  Desk  Lamp,8,39.00,312.00,Delivered
+SO-5184,"August 6, 2026",Nick Diaz,nick.diaz@example.com,Germany,Cotton Throw Blanket,1,45.00 USD,45.00,Delivered
+SO-5384,"August 27, 2026",Karen Adams  ,karen.adams@example.com,U.K.,NOTEBOOK PACK OF 5,1,14.00,14.00,Return
+SO-5176,11 Sep 2026,Leo Clark,leo.clark@example.com,United Kingdom,Notebook Pack of 5,2,14.00,28.00,Delivered
+SO-5378,2026-11-12,"Diaz, Sam",sam.diaz@example.com,united states,Laptop Stand,2,36.00 USD,72.00,Deliverd
+SO-5164,20.07.26,"Scott, Carla",carla.scott@example.com,AUS,STEEL WATER BOTTLE,4,18.00,72.00,DELIVERED
+SO-5073,2026-07-01,Leo Owens, leo.owens@example.com,U.K.,Notebook Pack of 5,two,14.00,28.00,Pending
+SO-5065,2026-09-01,Rosa Nolan,rosa.nolan@example.com,united states,Steel Water Bottle,10,USD 18.00,180.00,delivered
+SO-5031,21/09/2026,HENRY MOORE,henry.moore@example.com,United Kingdom,LED Desk Lamp,one,39.00,39.00,DELIVERED
+SO-5201,28.08.26,Gina Evans,gina.evans@example.com,Germany,Notebook Pack of 5,10,14.00,140.00,Delivered
+SO-5319,46301,Leo Baker,leo.baker@example.com,USA,Laptop Stand,1,USD 36.00,$36.00,Delivered
+SO-5230,17 Jul 2026,paul hughes,paul.hughes@example.com,U.K.,Notebook Pack of 5,5,14.00,$70.00,PENDING
+SO-5318,5 Aug 2026,Ines  Perez,ines.perez@example.com,Canada,Notebook Pack of 5,2,14.00,28.00,Delivered
+SO-5062,"July 19, 2026",Karen Lewis,karen.lewis@example.com,united kingdom,LED Desk Lamp,5,39.00,195.00,delivered
+SO-5240,2026-11-05,Olga Lewis,olga.lewis@example.com,USA,Steel Water Bottle,2,18.00,36.00,Delivered
+SO-5327,2026-11-04,Nick Nolan,nick.nolan@example.com,United Kingdom,Cotton  Throw  Blanket,2,45.00,90.00,Delivered
+SO-5012,2026-07-29,Rosa Evans,rosa.evans@example.com,Austrailia,Steel Water Bottle,10,18.00 USD,,pending
+SO-5123,03.08.26,Rosa Lewis,rosa.lewis@example.com,United Kingdom,Travel Backpack,10,64.00,640.00,Pending
+SO-5162,2026-10-19,Rosa Green,rosa.green@example.com,australia,Cotton Throw Blanket,3,45.00 USD,,RETURNED
+SO-5284,16.11.26, Ben Green,ben.green@example.com,Germany,LED DESK LAMP,2,39.00,,Returned
+SO-5337,2026-11-16,Ines King,,United Kingdom,laptop stand,three,36.00,108.00,Deliverd
+SO-5362,13.08.26,David Adams,david.adams@example.com,United States,Laptop Stand,3,36.00 USD,108.00,Delivered
+SO-5253,07.07.26,David  Clark, david.clark@example.com,CA,Notebook Pack of 5,9,14.00,$126.00,pending
+SO-5292,16 Sep 2026,Emma Owens,emma.owens@example.com,DE,Laptop Stand,2,36.00,USD 72.00,Returned
+SO-5273,"August 15, 2026",Umar Owens, umar.owens@example.com,Australia,Steel Water Bottle,4,18.00,$72.00,Deliverd
+SO-5198,46218,Rosa Moore, rosa.moore@example.com,United Kingdom,laptop stand,4,36.00,144.00,Returned
+SO-5089,2026-11-14,Nick Diaz,nick.diaz@example.com,United States,Travel Backpack,4,64.00,$256.00,Pending
+SO-5172,"August 28, 2026",Alice Owens,alice.owens@example.com,Canada,Travel Backpack,3,64.00,192.00,Returned
+SO-5168,2026-07-01,Leo Owens,leo.owens@example.com,U.S.,steel water bottle,six,18.00,,Delivered
+SO-5028,2 Sep 2026,Ines Turner,ines.turner@example.com,CA,Steel Water Bottle,2,18.00,,Delivered
+SO-5066,"July 27, 2026",Maria Evans,maria.evans@example.com,United States,travel backpack,4,64.00 USD,256.00,delivered
+SO-5406,"September 29, 2026", Emma Diaz,emma.diaz@example.com,United States,LED Desk Lamp,12 pcs,USD 39.00,468.00,Delivered
+SO-5072,10.09.26,NICK HUGHES,nick.hughes@example.com,DE,Travel Backpack,4,64.00 USD,256.00,pending
+SO-5202,"August 29, 2026",Alice King,ALICE.KING@EXAMPLE.COM,UK,COTTON THROW BLANKET,4,USD 45.00,,Delivered
+SO-5087,2026-07-20,OLGA NOLAN,olga.nolan@example.com,australia,Laptop Stand,9,36.00 USD,324.00,cancel
+SO-5398,46283,Rosa Owens, rosa.owens@example.com,USA,Laptop Stand,5,36.00,180.00,Delivered
+SO-5385,46346,Nick Reed,nick.reed@example.com,Australia,Cotton Throw Blanket,2,$45.00,90.00,delivered
+SO-5405,46284,DAVID ADAMS,david.adams@example.com,united kingdom,LED Desk Lamp,3,39.00 USD,,Deliverd
+SO-5404,2026-10-15,Olga Foster,OLGA.FOSTER@EXAMPLE.COM,Germny,Steel Water Bottle,10 pcs,18.00,180.00,Delivered
+SO-5293,17 Jul 2026,Maria Lewis,maria.lewis@example.com,United Kingdom,Laptop Stand,12 pcs,$36.00,,Delivered
+SO-5243,46284,Maria Scott,maria.scott@example.com,Germany, LED Desk Lamp,3,39.00,$117.00,cancel
+SO-5306,2026-08-04,Paul Jones,PAUL.JONES@EXAMPLE.COM,United States,LED Desk Lamp,8,39.00,312.00,Return
+,,,,,,,,,
+SO-5025,24 Aug 2026,"Green, Emma", emma.green@example.com,USA,Cotton Throw Blanket,4,45.00,,Cancelled
+SO-5052,46321,paul jones,paul.jones@example.com,United Kingdom,LED Desk Lamp,2,39.00 USD,78.00,Returned
+SO-5354,31/10/2026,Umar King, umar.king@example.com,United States, Notebook Pack of 5,4,14.00,56.00,Delivered
+SO-5296,26.10.26,GINA SCOTT,gina.scott@example.com,Germny,Cotton Throw Blanket,7,45.00,315.00,DELIVERED
+SO-5353,2026-09-30,David King, david.king@example.com,United Kingdom,Notebook Pack of 5,4,14.00,56.00,Returned
+SO-5148,01/08/2026,NICK WOOD,nick.wood@example.com,Austrailia,NOTEBOOK PACK OF 5,1,USD 14.00,14.00,Pending
+SO-5015,2026-08-11,Umar Adams,umar.adams@example.com,Austrailia,Notebook Pack of 5,three,USD 14.00,42.00,PENDING
+SO-5305,"November 20, 2026",ROSA NOLAN,rosa.nolan @ example.com,United Kingdom,TRAVEL BACKPACK,2,64.00,$128.00,pend.
+SO-5169,06/10/2026,carla owens,carla.owens@example.com,United States,Steel Water Bottle,4,$18.00,,pend.
+SO-5251,31/02/2026,Emma Clark,emma.clark@example.com,Canada,Steel Water Bottle,1,18.00 USD,,Deliverd
+SO-5131,12/10/2026,Alice Green,alice.green@example.com,Australia,steel water bottle,8,18.00,144.00,Pending
+SO-5016,01/10/2026,Frank Irwin,frank.irwin@example.com,canada,travel backpack,1,USD 64.00,USD 64.00,Delivered
+SO-5124,28 Jul 2026,tina baker,tina.baker@example.com,Canada,STEEL WATER BOTTLE,1,18.00 USD,,Delivered
+SO-5367,2026-08-27,david clark,david.clark@example.com,Untied Kingdom,LED Desk Lamp  ,1,39.00 USD,39.00,pending
+SO-5093,"July 30, 2026",Leo Jones,leo.jones@example.com,Australia,Cotton Throw Blanket,5,$45.00,,Returned
+SO-5290,21/10/2026,Emma Baker,emma.baker @ example.com,AUS,Travel Backpack,-2,64.00,,Deliverd
+SO-5106,2026-10-09,Sam Moore,sam.moore@example.com,CA,Cotton  Throw  Blanket,10,$45.00,450.00,Delivered
+SO-5057,"November 19, 2026","Foster, Carla",carla.foster @ example.com,United Kingdom,Cotton Throw Blanket,4,45.00,180.00,Delivered
+SO-5214,2026-07-21,carla reed,carla.reed@example.com,germany,Steel Water Bottle,2,18.00,$36.00,Returned
+SO-5289,46254,Paul Green,paul.green@example.com,UK,Cotton Throw Blanket,7,45.00,,delivered
+SO-5275,20 Aug 2026,Ben Diaz, ben.diaz@example.com,Canada,Travel Backpack,8,64.00 USD,512.00,Delivered
+SO-5208,2026-07-01,Nick Reed,nick.reed @ example.com,AUS,Steel Water Bottle,2,USD 18.00,36.00,DELIVERED
+SO-5258,25/09/2026,LEO IRWIN, leo.irwin@example.com,united states,notebook pack of 5,1,14.00,14.00,cancel
+SO-5351,2026-10-03,Leo Reed,leo.reed@example.com,UK,Notebook Pack of 5,4,14.00 USD,56.00,Delivered
+SO-5064,2026-08-22,Jack Scott,jack.scott@example.com,DE,Notebook Pack of 5,three,14.00,42.00,Deliverd
+SO-5092,05.10.26,Gina Evans,gina.evans@example.com,Germany,Travel Backpack,4,$64.00,$256.00,Delivered
+SO-5042,"November 7, 2026",ALICE MOORE,alice.moore@example.com,AUS,Steel Water Bottle,1,18.00,18.00,Delivered
+SO-5343,2026-10-04, Olga Scott,olga.scott@example.com,Germany,Steel Water Bottle,8,18.00,144.00,delivered
+SO-5339,21.09.26,Gina Scott,gina.scott@example.com,CANADA,Travel Backpack,1,USD 64.00,64.00,DELIVERED
+SO-5153,31/07/2026,Rosa Nolan,rosa.nolan@example.com,United Kingdom,Notebook Pack of 5,3,14.00,42.00,Delivered
+SO-5200,2026-07-21,MARIA PEREZ, maria.perez@example.com,U.S.,Cotton Throw Blanket,1,45.00,45.00,Delivered
+SO-5017,31 Jul 2026,Jack Baker,jack.baker@example.com,Germany,Steel Water Bottle,2,18.00,36.00,Delivered
+SO-5038,"August 8, 2026",HENRY OWENS,henry.owens@example.com,United States,Steel Water Bottle,12,$18.00,216.00,Delivered
+SO-5090,14.11.26,Rosa Moore,ROSA.MOORE@EXAMPLE.COM,UK,Steel Water Bottle,four,18.00,72.00,Deliverd
+SO-5194,"September 20, 2026",Olga Foster,olga.foster@example.com,United States,LED Desk Lamp,6,39.00,,Deliverd
+SO-5229,2026-07-23,Ben Wood  ,BEN.WOOD@EXAMPLE.COM,Germany,Cotton Throw Blanket,1,45.00,45.00,Delivered
+SO-5383,2026-08-18,Leo Perez,leo.perez@example.com,United States,Laptop Stand,2,36.00,72.00,Deliverd
+SO-5078,2026-08-03,INES IRWIN,ines.irwin@example.com,Australia,Notebook Pack of 5,6,14.00,84.00,Cancelled
+SO-5238,07.09.26,Ines Nolan,ines.nolan@example.com,Untied Kingdom,Travel Backpack,3,64.00,192.00,Delivered
+SO-5336,"July 15, 2026",karen diaz,karen.diaz@example.com,United States,Travel Backpack,12,64.00,768.00,Cancelled
+SO-5272,04.08.26,Maria Adams,maria.adams@example.com,US,Cotton Throw Blanket,4,45.00,180.00,Delivered
+SO-5416,46237,Carla Perez,carla.perez@example.com,united kingdom,Notebook Pack of 5,six,14.00,,Delivered
+SO-5326,17.10.26, Rosa Moore,rosa.moore@example.com,United States,Travel Backpack,6,64.00 USD,384.00,Delivered
+SO-5218,08.08.26,Umar Green,umar.green@example.com,australia,TRAVEL BACKPACK,3,USD 64.00,,Delivered
+SO-5146,"October 12, 2026",Carla Irwin,carla.irwin@example.com,Germany,cotton throw blanket,2,45.00,90.00,Deliverd
+SO-5137,"July 21, 2026",Emma Wood,emma.wood@example.com,United Kingdom,Steel Water Bottle,3,USD 18.00,,delivered
+SO-5185,17 Oct 2026,PAUL IRWIN, paul.irwin@example.com,Germany, Cotton Throw Blanket,8,45.00,360.00,pend.
+SO-5242,20/09/2026,"Green, Paul", paul.green@example.com,Germany,Laptop Stand,1,36.00,36.00,Deliverd
+SO-5257,"July 9, 2026",Sam Foster,sam.foster@example.com,CANADA,Travel Backpack,3,64.00,192.00,DELIVERED
+SO-5005,46350,Gina Wood,gina.wood@example.com,United Kingdom,Steel Water Bottle,3,$18.00,54.00,Deliverd
+SO-5340,21 Sep 2026,David Scott  ,david.scott @ example.com,United States,LED Desk Lamp,2,39.00,,Delivered
+SO-5352,"November 20, 2026",TINA BAKER,tina.baker@example.com,Australia,Travel Backpack,2,64.00,$128.00,delivered
+SO-5136,04.11.26,Karen King,karen.king@example.com,canada,Laptop Stand  ,two,USD 36.00,72.00,Pending
+SO-5061,2026-09-04,David  Wood, david.wood@example.com,United Kingdom,Notebook Pack of 5,1,14.00,14.00,Delivered
+SO-5204,30/10/2026,Nick Wood  ,nick.wood@example.com,United Kingdom,Travel Backpack,5,64.00,320.00,pend.
+SO-5149,"August 8, 2026",Frank King,frank.king@example.com,CANADA,Steel Water Bottle,3,18.00,54.00,Deliverd
+SO-5267,01/07/2026,CARLA IRWIN,carla.irwin@example.com,Austrailia,LED Desk Lamp,1,USD 39.00,39.00,Returned
+SO-5071,2026-10-30,Jack Diaz,jack.diaz@example.com,Canada,Cotton Throw Blanket,five,45.00,,Deliverd
+SO-5290,21/10/2026,Emma Baker,emma.baker @ example.com,AUS,Travel Backpack,-2,64.00,,Deliverd
+SO-5381,46309,Sam Nolan,sam.nolan@example.com,CA,notebook pack of 5,12,14.00,,Delivered
+SO-5036,46298,Jack Clark  ,n/a,United Kingdom,Notebook Pack of 5,2,14.00,28.00,cancel
+SO-5331,2026-09-25,Nick Clark,nick.clark@example.com,U.K.,LAPTOP STAND,2,USD 36.00,72.00,Delivered
+SO-5206,08/07/2026,Gina Nolan,gina.nolan@example.com,United Kingdom,Notebook Pack of 5,2,14.00,28.00,pending
+SO-5276,08.10.26,Ines Reed,INES.REED@EXAMPLE.COM,United States,Steel Water Bottle,3,18.00 USD,54.00,Delivered
+SO-5304,12 Sep 2026,"Turner, Maria",maria.turner@example.com,Australia,LED Desk Lamp,2,$39.00,78.00,Delivered
+SO-5112,46234,UMAR REED,umar.reed@example.com,CA,COTTON THROW BLANKET,8,45.00,360.00,delivered
+SO-5345,2026-08-10,Henry Irwin,henry.irwin@example.com,Germany,Laptop Stand,1,36.00,36.00,Pending
+SO-5410,2026-08-24,Umar King,umar.king@example.com,Germany,TRAVEL BACKPACK,2,64.00,128.00,DELIVERED
+SO-5060,01/07/2026,"Jones, Sam",sam.jones@example.com,Germany,Cotton Throw Blanket,10,45.00,$450.00,Cancelled
+SO-5081,46248,Paul Adams,paul.adams@example.com,Canada,LAPTOP STAND,2,$36.00,72.00,Cancelled
+SO-5329,2026-07-26,Rosa Owens,rosa.owens@example.com,AUS,LED Desk Lamp,1,39.00,USD 39.00,Delivered
+SO-5167,17 Oct 2026,Leo Reed,leo.reed@example.com,Australia,Steel Water Bottle,4,18.00,,Deliverd
+SO-5127,13 Sep 2026,Olga Foster,olga.foster@example.com,Germany,notebook pack of 5,6,14.00,USD 84.00,Delivered
+SO-5299,01/11/2026,KAREN SCOTT,karen.scott@example.com,U.K.,Laptop Stand,4,36.00,144.00,DELIVERED
+SO-5152,2026-08-15,Maria Irwin,maria.irwin@example.com,Germany,Steel Water Bottle,2,18.00,36.00,DELIVERED
+SO-5082,06/07/2026,Nick Nolan  ,nick.nolan@example.com,Germny,Notebook Pack of 5,3,14.00,42.00,Delivered
+SO-5335,"October 25, 2026", Carla Green,carla.green@example.com,Australia,Steel Water Bottle,4,18.00,72.00,RETURNED
+SO-5187,8 Oct 2026,alice owens,alice.owens@example.com,Australia,laptop stand,5,36.00,,delivered
+SO-5372,2026-10-21,David Foster,david.foster@example.com,U.S.,Travel Backpack,1,$64.00,64.00,Pending
+SO-5094,2026-08-14,sam wood,SAM.WOOD@EXAMPLE.COM,AUS,Travel Backpack  ,11,64.00,$704.00,Delivered
+SO-5333,2026-11-20, Paul Jones,paul.jones@example.com,United States,Steel Water Bottle,4,18.00,72.00,pend.
+SO-5063,2026-09-03,Jack Irwin,jack.irwin@example.com,United Kingdom,Notebook Pack of 5,two,$14.00,28.00,CANCELLED
+SO-5365,2026-09-17,Jack Perez, jack.perez@example.com,germany,LED Desk Lamp,5,39.00 USD,,delivered
+SO-5071,30/10/2026,Jack Diaz,jack.diaz@example.com,Canada,Cotton Throw Blanket,5,45.00,$225.00,DELIVERED
+SO-5078,2026-08-03,INES IRWIN,ines.irwin@example.com,Australia,Notebook Pack of 5,6,14.00,84.00,Cancelled
+SO-5210,2026-10-19,Sam King, sam.king@example.com,Canada,Cotton Throw Blanket,10,45.00,,cancel
+SO-5308,46346,Tina Nolan,tina.nolan@example.com,United Kingdom,Steel Water Bottle,10,18.00,USD 180.00,delivered
+SO-5324,46227,rosa owens, rosa.owens@example.com,canada,Travel Backpack,1,USD 64.00,USD 64.00,Deliverd
+SO-5239,05/11/2026,Ines Nolan,ines.nolan@example.com,Austrailia,LAPTOP STAND,4,36.00,144.00,pend.
+SO-5360,14.09.26,David King,david.king @ example.com,US, Steel Water Bottle,2,18.00,$36.00,DELIVERED
+SO-5129,46301,BEN TURNER,ben.turner@example.com,United Kingdom,LED Desk Lamp,3,$39.00,,Pending
+SO-5029,2026-09-22,"Green, Sam",SAM.GREEN@EXAMPLE.COM,Canada,Steel Water Bottle,2,18.00 USD,36.00,Delivered
+SO-5039,01/08/2026,Rosa Turner,rosa.turner@example.com,Germany,LED Desk Lamp,six,39.00,,Delivered
+SO-5246,"October 22, 2026","Moore, Umar",umar.moore@example.com,United States,NOTEBOOK PACK OF 5,4,14.00,56.00,Deliverd
+SO-5203,46241,Alice Irwin,alice.irwin@example.com,Canada,Cotton Throw Blanket,3,45.00,135.00,Deliverd
+SO-5161,"August 1, 2026",Rosa Perez,rosa.perez @ example.com,Australia,Notebook Pack of 5,2,USD 14.00,$28.00,Delivered
+SO-5023,2026-08-17,Henry Owens, henry.owens@example.com,Australia,Cotton Throw Blanket,10,45.00,450.00,pending
+SO-5173,2026-11-16,Gina Turner,gina.turner @ example.com,United Kingdom,travel backpack,1,64.00,64.00,Delivered
+SO-5140,"September 8, 2026",karen green,karen.green@example.com,Australia,Cotton Throw Blanket,1,45.00,USD 45.00,Cancelled
+SO-5205,21.09.26,umar moore,umar.moore@example.com,canada,Laptop Stand  ,12,36.00,,Pending
+SO-5046,"October 19, 2026",Carla Owens,carla.owens@example.com,U.S.,Travel Backpack,1,64.00,USD 64.00,RETURNED
+SO-5119,25 Nov 2026,Henry Turner,henry.turner@example.com,Australia,Steel Water Bottle,6,18.00,108.00,Pending
+SO-5086,19 Aug 2026,"Owens, Tina",tina.owens@example.com,CANADA,Travel Backpack,12,64.00,768.00,delivered
+SO-5358,02/10/2026,Emma Irwin, emma.irwin@example.com,Canada,Cotton Throw Blanket,6,45.00,270.00,PENDING
+SO-5237,2026-08-01,Alice Reed,alice.reed@example.com,australia,Cotton Throw Blanket,2,45.00,90.00,Pending
+SO-5030,2026-10-07,sam evans,sam.evans@example.com,United Kingdom,Steel Water Bottle,5,18.00,90.00,Deliverd
+SO-5134,2026-08-14,Sam Clark,sam.clark@example.com,USA, Cotton Throw Blanket,six,45.00,270.00,Deliverd
+SO-5231,7 Nov 2026,Leo Foster,leo.foster@example.com,Germny,LED Desk Lamp,9,$39.00,351.00,delivered
+SO-5384,2026-08-27,"Adams, Karen",karen.adams@example.com,United Kingdom, Notebook Pack of 5,1,14.00,14.00,Returned
+SO-5328,2026-07-22,Alice Baker,alice.baker@example.com,Canada,Notebook Pack of 5,2,14.00,28.00,Delivered
+SO-5170,11 Oct 2026,MARIA HUGHES,maria.hughes@example.com,Germany,COTTON THROW BLANKET,2,45.00,90.00,Delivered
+SO-5062,"July 19, 2026",Karen Lewis,karen.lewis@example.com,united kingdom,LED Desk Lamp,5,39.00,195.00,delivered
+SO-5227,26 Sep 2026,Maria Adams, maria.adams@example.com,Australia,LED Desk Lamp,1,39.00,$39.00,Delivered
+SO-5371,2026-07-29,"Perez, Umar",umar.perez@example.com,Germany,Travel Backpack,2,$64.00,128.00,pend.
+SO-5286,"September 19, 2026",Olga Reed, olga.reed@example.com,U.S.,Travel Backpack,3,64.00,192.00,PENDING
+SO-5058,46353,Gina King,gina.king@example.com,United Kingdom,Travel Backpack,4,USD 64.00,256.00,Delivered
+SO-5132,18/07/2026,Carla Perez,carla.perez@example.com,Germany,Cotton Throw Blanket,five,$45.00,225.00,Delivered
+SO-5079,46240,Leo Wood, leo.wood@example.com,Canada,Notebook Pack of 5,3,14.00,42.00,DELIVERED
+SO-5097,2026-07-29,Nick Nolan,nick.nolan@example.com,Canada,LED Desk Lamp,5,USD 39.00,195.00,Pending
+SO-5350,46342,Olga Diaz,olga.diaz@example.com,Australia,Steel Water Bottle,5,USD 18.00,90.00,Pending
+SO-5119,"November 25, 2026",Henry Turner,henry.turner@example.com,AUS,Steel Water Bottle,6,18.00,,Pending
+SO-5380,2026-07-03,Nick Wood,nick.wood@example.com,U.S.,Cotton Throw Blanket,1,45.00,,pend.
+SO-5069,2026-08-08,Frank Baker,frank.baker@example.com,United Kingdom,COTTON THROW BLANKET,3,$45.00,135.00,Delivered
+SO-5056,2026-10-26,Nick King,nick.king@example.com,United Kingdom,Notebook Pack of 5,2,USD 14.00,$28.00,Delivered
+SO-5219,18/07/2026, Henry Owens,henry.owens@example.com,UK,LED Desk Lamp,10,39.00,390.00,Delivered
+SO-5215,17.08.26,Rosa Diaz,rosa.diaz@example.com,United States,Cotton Throw Blanket,1,$45.00,45.00,delivered
+SO-5283,25 Jul 2026,INES GREEN,ines.green@example.com,Australia,Notebook Pack of 5,four,USD 14.00,56.00,CANCELLED
+SO-5122,2026-11-04,Karen Diaz,karen.diaz@example.com,Australia,LED Desk Lamp,6,39.00,234.00,cancel
+SO-5377,"August 15, 2026",Frank Lewis,frank.lewis @ example.com,USA,Travel  Backpack,12,USD 64.00,768.00,Delivered
+SO-5045,27 Aug 2026,David Irwin,david.irwin@example.com,United Kingdom,LED Desk Lamp,2,39.00,78.00,Deliverd
+SO-5109,2026-10-14,Olga Hughes,olga.hughes@example.com,DE,Steel Water Bottle,1,18.00,18.00,Pending
+SO-5091,"October 8, 2026", Ines Foster,n/a,United States,Laptop Stand,one,$36.00,36.00,Deliverd
+SO-5302,2026-07-13,leo baker,leo.baker @ example.com,AUS,Steel Water Bottle,10,USD 18.00,USD 180.00,Deliverd
+SO-5266,2026-10-13,Nick Foster,nick.foster@example.com,Untied Kingdom,Steel Water Bottle,2,18.00,36.00,Delivered
+SO-5044,2026-08-03,Carla Lewis,carla.lewis@example.com,UK,Notebook Pack of 5,4,$14.00,56.00,Pending
+SO-5008,"September 25, 2026","Reed, Karen",karen.reed@example.com,united states,Travel Backpack,6,64.00,384.00,Delivered
+SO-5287,2026-10-14,Frank  Jones,FRANK.JONES@EXAMPLE.COM,AUS,LED Desk Lamp,2,39.00,78.00,Pending
+SO-5160,2026-10-29,Karen Nolan,karen.nolan@example.com,Germany,Laptop Stand,2,36.00,$72.00,Delivered
+SO-5100,26 Jul 2026,Karen Hughes,karen.hughes@example.com,Germny,Steel Water Bottle,4,18.00,72.00,Delivered
+SO-5397,2026-09-27,Leo Nolan,leo.nolan@example.com,Canada,Steel Water Bottle  ,2,18.00,36.00,Delivered
+SO-5311,25 Nov 2026,Alice Turner,alice.turner@example.com,Germany,Steel Water Bottle,7,18.00,126.00,pend.
+SO-5265,"October 28, 2026",David Baker,DAVID.BAKER@EXAMPLE.COM,UK,Cotton Throw Blanket,1,45.00,,Delivered
+SO-5143,2026-07-05,Jack King,jack.king@example.com,U.K.,Travel Backpack,4,64.00,256.00,pending
+SO-5032,46308,Nick Owens,nick.owens@example.com,Germany,Travel Backpack,3,64.00,$192.00,Delivered
+SO-5144,2026-08-02,Gina Perez,gina.perez@example.com,Germany,LED Desk Lamp,3,39.00 USD,117.00,DELIVERED
+SO-5088,2026-08-10,Leo Baker, leo.baker@example.com,united kingdom,Travel Backpack,6,64.00,384.00,pend.
+SO-5316,46307,Carla Owens,carla.owens@example.com,Untied Kingdom,STEEL WATER BOTTLE,3,18.00 USD,54.00,Delivered
+SO-5350,46342,OLGA DIAZ, olga.diaz@example.com,Austrailia,Steel Water Bottle,5,18.00,90.00,Pending
+SO-5067,20.07.26,CARLA BAKER,CARLA.BAKER@EXAMPLE.COM,DE,LED Desk Lamp,6,39.00,,returned
+SO-5117,20/09/2026,Emma Hughes,emma.hughes@example.com,united kingdom,Laptop Stand,5,36.00,180.00,delivered
+SO-5271,9 Oct 2026,Tina King,tina.king @ example.com,U.K., Notebook Pack of 5,10,14.00,USD 140.00,Deliverd
+SO-5418,23 Sep 2026,alice green, alice.green@example.com,Australia,Travel Backpack,6,64.00,USD 384.00,Delivered
+SO-5407,46343,Maria Clark,maria.clark @ example.com,Germany,LED Desk Lamp,4,39.00,156.00,RETURNED
+SO-5282,2026-08-28,"Nolan, Ben",ben.nolan@example.com,AUS,Notebook Pack of 5,3,14.00,$42.00,Pending
+SO-5050,"November 15, 2026",Gina  Lewis, gina.lewis@example.com,U.S.,Cotton Throw Blanket,2,45.00,90.00,Delivered
+SO-5154,2026-09-01,Jack King  , jack.king@example.com,AUS,steel water bottle,1,18.00 USD,18.00,returned
+SO-5183,"September 12, 2026",Karen Baker,karen.baker@example.com,canada,Notebook  Pack  of  5,8,14.00,112.00,DELIVERED
+SO-5342,2026-07-17,david green,david.green@example.com,US,Cotton Throw Blanket,10 pcs,45.00,450.00,PENDING
+SO-5024,2026-07-21,Jack Owens,jack.owensexample.com,united states,COTTON THROW BLANKET,3,45.00 USD,135.00,Delivered
+SO-5226,2026-08-30,Leo Jones, leo.jones@example.com,United Kingdom,Steel Water Bottle,1,18.00,18.00,Delivered
+SO-5179,18.07.26,Karen Reed,KAREN.REED@EXAMPLE.COM,DE,LED Desk Lamp,1,39.00,USD 39.00,delivered
+SO-5274,2026-08-02,MARIA EVANS,MARIA.EVANS@EXAMPLE.COM,australia,Cotton Throw Blanket,10 pcs,45.00 USD,450.00,Cancelled
+SO-5346,17 Aug 2026,paul jones,paul.jones@example.com,United States,Laptop Stand,6,$36.00,216.00,Returned
+SO-5103,2026-08-20,Olga Wood,OLGA.WOOD@EXAMPLE.COM,U.K.,Laptop Stand,3,36.00,108.00,Delivered
+SO-5111,"October 20, 2026",Umar Clark,umar.clark@example.com,United Kingdom,Notebook Pack of 5,1,14.00,14.00,Pending
+SO-5120,20.11.26,Alice  Evans,alice.evans@example.com,United States,Cotton Throw Blanket,10,$45.00,,Delivered
+SO-5389,46351,David Perez,david.perez@example.com,Germany,Cotton Throw Blanket,9,45.00,405.00,Delivered
+SO-5035,2026-10-17,Alice King,alice.king@example.com,Germny,Cotton Throw Blanket,four,45.00,$180.00,Returned
+,,,,,,,,,
+SO-5101,02/09/2026,Paul Owens,paul.owens @ example.com,DE,Cotton Throw Blanket,3,45.00,135.00,delivered
+SO-5096,2026-09-09,Emma Wood,emma.wood @ example.com,Australia,LED Desk Lamp  ,11,39.00,,DELIVERED
+SO-5408,2026-07-12,"Jones, Olga",olga.jones@example.com,US,LED Desk Lamp,2,39.00,78.00,Delivered
+SO-5347,??,Carla Owens,carla.owens@example.com,Germany,Travel Backpack,1,$64.00,64.00,pending
+SO-5371,2026-07-29,"Perez, Umar",umar.perez@example.com,Germany,Travel Backpack,2,$64.00,128.00,pend.
+SO-5338,16.09.26,Rosa Foster,rosa.foster@example.com,germany,Laptop Stand,4,36.00,,Delivered
+SO-5059,19 Jul 2026,emma moore,emma.moore@example.com,DE, Notebook Pack of 5,three,14.00 USD,42.00,DELIVERED
+SO-5334,46311,"Irwin, Alice",alice.irwin@example.com,United Kingdom,LED Desk Lamp  ,1,39.00,39.00,Deliverd
+SO-5022,27.10.26,Karen Nolan,karen.nolan@example.com,Canada,Cotton Throw Blanket,5,USD 45.00,225.00,delivered
+SO-5115,2026-10-02,"Nolan, Leo",leo.nolan@example.com,united states,Laptop Stand,1,36.00 USD,36.00,Returned
+SO-5070,2026-07-15,Frank Green,frank.green@example.com,Germany,Travel Backpack,1,64.00 USD,64.00,pending
+,,,,,,,,,
+SO-5356,29 Sep 2026,"Adams, Carla",carla.adams@example.com,Australia,Travel Backpack,3,64.00 USD,192.00,DELIVERED
+SO-5355,2026-11-22,Emma Lewis,emma.lewis@example.com,US,led desk lamp,2,39.00,78.00,Delivered
+SO-5402,"October 15, 2026",Emma Adams,emma.adams@example.com,United Kingdom,Laptop Stand,1,36.00,USD 36.00,Pending
+SO-5222,2026-09-26,DAVID IRWIN,david.irwin@example.com,United Kingdom,cotton throw blanket,6,45.00,,Deliverd
+SO-5126,2026-07-28,ROSA JONES, rosa.jones@example.com,canada,Steel Water Bottle,1,$18.00,18.00,Delivered
+SO-5255,17.08.26,"King, Frank",frank.king@example.com,USA,Travel Backpack,10,64.00,640.00,Pending
+SO-5037,,leo owens,leo.owens@example.com,DE,led desk lamp,4,39.00,156.00,Return
+SO-5163,12.08.26,"Clark, Karen",karen.clark@example.com,germany,Laptop Stand,2,36.00 USD,72.00,Pending
+SO-5249,12.09.26,Olga Scott,OLGA.SCOTT@EXAMPLE.COM,U.K.,Travel Backpack,2,USD 64.00,128.00,Delivered
+SO-5182,31 Oct 2026,"King, Karen",karen.king@example.com,United Kingdom,LED Desk Lamp,10,39.00,USD 390.00,Deliverd
+SO-5128,"July 2, 2026",Carla Clark, carla.clark@example.com,australia,LED Desk Lamp,1,$39.00,39.00,delivered
+SO-5191,15.08.26,Umar Perez, umar.perez@example.com,USA,Steel Water Bottle,2,$18.00,36.00,Delivered
+SO-5150,09.11.26,David Evans, david.evans@example.com,Germny,Notebook Pack of 5,11,14.00,154.00,CANCELLED
+SO-5294,46334,Frank Foster,FRANK.FOSTER@EXAMPLE.COM,australia,Travel Backpack,4,64.00,256.00,Cancelled
+SO-5195,2026-10-09,Jack Diaz,jack.diaz@example.com,DE,Travel Backpack,5,64.00,,Pending
+SO-5300,"July 17, 2026",KAREN PEREZ,n/a,USA,Cotton Throw Blanket,two,45.00,$90.00,DELIVERED
+SO-5150,09.11.26,David Evans, david.evans@example.com,Germny,Notebook Pack of 5,11,14.00,154.00,CANCELLED
+SO-5303,2026-10-04,Emma Reed,emma.reed@example.com,AUS,LED Desk Lamp,2,39.00,78.00,Delivered
+SO-5270,2026-08-30,Emma Irwin,EMMA.IRWIN@EXAMPLE.COM,Canada,LED Desk Lamp,6,$39.00,234.00,pend.
+SO-5105,,Maria Adams,maria.adams@example.com,Untied Kingdom,Cotton Throw Blanket,6,45.00,270.00,Delivered
+SO-5245,2026-08-18,ben foster,ben.foster@example.com,Australia,Steel Water Bottle,10,18.00,USD 180.00,Delivered
+SO-5099,2026-09-17,Alice  Green,alice.green@example.com,United States,LED  Desk  Lamp,1,39.00,USD 39.00,Deliverd
+SO-5013,7 Sep 2026,Maria Moore,maria.moore@example.com,USA,Travel Backpack,3,64.00,192.00,Deliverd
+SO-5268,2026-09-26,Alice Green,alice.green@example.com,United States,Cotton Throw Blanket,2,45.00 USD,,Delivered
+SO-5275,20 Aug 2026,Ben Diaz, ben.diaz@example.com,Canada,Travel Backpack,8,64.00 USD,512.00,Delivered
+SO-5084,08.09.26,Karen Baker,karen.baker@example.com,Canada,steel water bottle,12,$18.00,216.00,Deliverd
+SO-5391,2026-07-11,alice adams,alice.adams@example.com,Canada,LAPTOP STAND,6,36.00,216.00,pend.
+SO-5135,28/08/2026,ines owens,ines.owens @ example.com,Canada,Cotton Throw Blanket,8 pcs,45.00,,Return
+SO-5382,2026-11-10,Maria Evans,maria.evans@example.com,United States,LED Desk Lamp,10,39.00,390.00,Deliverd
+SO-5376,2026-11-14,Nick Adams,NICK.ADAMS@EXAMPLE.COM,Australia,travel backpack,4,64.00,256.00,Returned
+SO-5313,"November 13, 2026",alice diaz,alice.diaz @ example.com,australia,Notebook Pack of 5,two,14.00,,Delivered
+SO-5158,2026-10-16,Frank Lewis,frank.lewis@example.com,Germany, Steel Water Bottle,12,18.00,$216.00,Cancelled
+SO-5241,46232,Carla Foster,carla.foster @ example.com,Canada,LED Desk Lamp,5,$39.00,195.00,Return
+SO-5262,2026-11-23,Olga Green,OLGA.GREEN@EXAMPLE.COM,United States,Cotton Throw Blanket,3,45.00,USD 135.00,DELIVERED
+SO-5344,2026-10-21,Rosa Perez,rosa.perez @ example.com,united kingdom,Laptop Stand,2,$36.00,72.00,Delivered
+SO-5125,17/07/2026,frank clark, frank.clark@example.com,Germny,Laptop Stand,2,36.00,72.00,Delivered
+SO-5047,15 Nov 2026,INES NOLAN,ines.nolan@example.com,Germany,STEEL WATER BOTTLE,2,18.00 USD,,CANCELLED
+SO-5074,27 Aug 2026,Nick Moore,NICK.MOORE@EXAMPLE.COM,united kingdom,Notebook Pack of 5,one,14.00 USD,,pend.
+SO-5397,2026-09-27,Leo Nolan,leo.nolan@example.com,Canada,Steel Water Bottle  ,2,18.00,36.00,Delivered
+SO-5018,"July 4, 2026","Turner, Umar",umar.turner @ example.com,germany, Notebook Pack of 5,2,$14.00,,Cancelled
+SO-5007,10 Nov 2026,Sam Nolan,sam.nolan@example.com,Australia,Travel Backpack,3,64.00,192.00,Delivered
+SO-5285,06.10.26,Tina Perez,tina.perez@example.com,united states,Notebook Pack of 5,1,$14.00,14.00,Cancelled
+,,,,,,,,,
+SO-5054,2026-07-12,sam reed,sam.reed@example.com,United States,LED Desk Lamp,5,39.00,195.00,Delivered
+,,,,,,,,,
+SO-5055,46324,Rosa Green,rosa.green@example.com,united kingdom,STEEL WATER BOTTLE,4,$18.00,$72.00,Delivered
+SO-5014,2026-08-03,carla owens,carla.owens @ example.com,United States,Steel Water Bottle,10,USD 18.00,180.00,CANCELLED
+,,,,,,,,,
+SO-5288,2026-11-03,FRANK ADAMS,frank.adams@example.com,CA,Steel Water Bottle,3,USD 18.00,,Returned
+SO-5235,"September 24, 2026",olga reed,olga.reed@example.com,DE,LED Desk Lamp,5,39.00,$195.00,Delivered
+SO-5011,2026-09-11,Karen Reed,karen.reed@example.com,united states,Steel Water Bottle,5,18.00,USD 90.00,Return
+SO-5190,2026-08-24,Ines Jones,ines.jones@example.com,Australia,Laptop Stand,4,36.00 USD,144.00,returned
+SO-5033,3 Jul 2026,Rosa Evans,rosa.evans@example.com,Germany,Travel Backpack,2,64.00,USD 128.00,Pending
+SO-5419,2026-07-15,Leo Diaz,LEO.DIAZ@EXAMPLE.COM,United States,Cotton Throw Blanket,1,USD 45.00,45.00,Deliverd
+SO-5387,46312,Frank Moore,frank.moore@example.com,Germany,Steel Water Bottle,3,18.00,$54.00,Pending
+SO-5142,11/08/2026,DAVID HUGHES,david.hughes@example.com,Germany,Laptop  Stand,-1,36.00,,Delivered
+SO-5199,"August 21, 2026",carla scott,carla.scott@example.com,United States,steel water bottle,3,18.00,54.00,Returned
+SO-5388,2026-11-20,Karen Green,karen.green@example.com,United Kingdom,LED Desk Lamp,1,39.00 USD,$39.00,pend.
+SO-5368,14.11.26,Tina Scott,TINA.SCOTT@EXAMPLE.COM,CA,Steel  Water  Bottle,4,18.00,72.00,Delivered
+SO-5139,23.09.26,Emma Hughes,emma.hughes@example.com,Australia,LED  Desk  Lamp,2,39.00 USD,USD 78.00,Delivered
+SO-5051,46325,Ines Diaz,ines.diaz@example.com,CANADA,Travel Backpack,four,USD 64.00,256.00,pending
+SO-5394,22.07.26,Tina Wood,tina.wood@example.com,United Kingdom,Steel Water Bottle,11 pcs,USD 18.00,198.00,Cancelled
+SO-5207,2026-11-09,frank turner,frank.turner@example.com,Germany,Steel Water Bottle,2,18.00,36.00,Pending
+SO-5370,27 Aug 2026,Ben King,ben.king@example.com,Germny,TRAVEL BACKPACK,2,64.00,128.00,CANCELLED
+SO-5192,16/11/2026,ben nolan,ben.nolan@example.com,united kingdom,Laptop  Stand,12,36.00,432.00,pending
+SO-5031,21/09/2026,HENRY MOORE,henry.moore@example.com,United Kingdom,LED Desk Lamp,one,39.00,39.00,DELIVERED
+SO-5083,17/11/2026, Tina Scott,tina.scott@example.com,canada,NOTEBOOK PACK OF 5,4,14.00,,Deliverd
+SO-5075,06/07/2026,Karen Nolan  ,karen.nolan@example.com,United Kingdom,Travel Backpack,two,USD 64.00,128.00,Delivered
+SO-5079,46240,leo wood, leo.wood@example.com,CA,Notebook Pack of 5,3,14.00,,Delivered
+SO-5002,2026-07-07,Rosa Baker,rosa.baker@example.com,CA,Travel Backpack,one,64.00 USD,64.00,Delivered
+SO-5264,23 Jul 2026, Frank Green,FRANK.GREEN@EXAMPLE.COM,U.S.,LED Desk Lamp,4,USD 39.00,156.00,Deliverd
+SO-5147,29/07/2026,DAVID OWENS,david.owens@example.com,United Kingdom,Travel Backpack,4,64.00,256.00,Delivered
+SO-5244,"July 9, 2026",Karen Moore,karen.moore@example.com,United Kingdom,LED Desk Lamp,1,39.00,39.00,Pending
+SO-5003,11.09.26,"Owens, Paul",n/a,Germany,Travel Backpack,3,USD 64.00,$192.00,DELIVERED
+SO-5053,"September 12, 2026","Reed, Leo",leo.reed@example.com,United States,Notebook Pack of 5,9,14.00 USD,126.00,Deliverd
+SO-5320,28 Sep 2026,Maria Evans,maria.evans@example.com,Canada,LED Desk Lamp,3,39.00,117.00,Delivered
+SO-5220,"August 6, 2026",umar owens,umar.owens@example.com,Germany,Cotton Throw Blanket,5,45.00,,delivered
+SO-5189,19 Nov 2026, Frank Jones,frank.jones@example.com,united kingdom, LED Desk Lamp,5,$39.00,195.00,canceled
+SO-5019,18/08/2026,olga jones,olga.jones@example.com,United States,NOTEBOOK PACK OF 5,5,14.00,,Delivered
+SO-5330,2026-10-30,Rosa Foster,rosa.foster@example.com,DE,Travel Backpack,3,USD 64.00,192.00,DELIVERED
+SO-5048,22.10.26,Paul Evans, paul.evans@example.com,Australia,Steel Water Bottle,2,18.00,$36.00,delivered
+SO-5009,04/09/2026,Henry Irwin,henry.irwin@example.com,United States,COTTON THROW BLANKET,2,45.00,90.00,Pending
+SO-5121,25/08/2026, Frank Perez,frank.perez@example.com,Germny,Laptop Stand,1,36.00,36.00,Delivered
+SO-5166,2026-09-02,Karen Hughes,karen.hughes@example.com,CANADA,STEEL WATER BOTTLE,4,18.00,72.00,Delivered
+SO-5080,13/09/2026,Gina Nolan,gina.nolan @ example.com,germany,Steel Water Bottle,1,18.00,18.00,Delivered
+SO-5041,14 Jul 2026,Henry Scott,henry.scott@example.com,U.S.,Travel Backpack,7,$64.00,448.00,Pending
+SO-5298,2026-10-20,Ben Foster,ben.foster@example.com,united kingdom,LED Desk Lamp  ,4,39.00,156.00,Delivered
+SO-5317,"August 8, 2026",Sam Reed,sam.reed@example.com,United Kingdom, Cotton Throw Blanket,7,45.00,315.00,RETURNED
+SO-5102,2026-08-19,ines lewis,ines.lewis@example.com,germany,Steel Water Bottle,4,USD 18.00,,delivered
+SO-5250,2026-07-19,Ben Green,ben.green@example.com,Canada,Laptop  Stand,1,36.00,36.00,DELIVERED
+SO-5193,2026-11-27,Jack Scott,JACK.SCOTT@EXAMPLE.COM,United Kingdom,Cotton Throw Blanket,6,45.00 USD,270.00,delivered
+SO-5098,"July 4, 2026",david wood,david.wood@example.com,US,LED Desk Lamp,4,39.00 USD,,pend.
+SO-5392,2026-09-25,"Foster, Carla",carla.foster@example.com,Canada,Laptop Stand,9,36.00,324.00,Delivered
+SO-5414,46286,Tina Reed,TINA.REED@EXAMPLE.COM,Canada,steel water bottle,3,18.00,$54.00,pend.
+SO-5256,2026-07-09,Leo Green, leo.green@example.com,CANADA,Cotton Throw Blanket,2,45.00,90.00,Deliverd
+SO-5230,17/07/2026,paul hughes,PAUL.HUGHES@EXAMPLE.COM,UK,Notebook Pack of 5,5,14.00,70.00,Pending
+SO-5113,29/10/2026,Gina Owens,GINA.OWENS@EXAMPLE.COM,USA,Laptop Stand,5,$36.00,180.00,delivered
+SO-5386,"August 23, 2026",ALICE OWENS,ALICE.OWENS@EXAMPLE.COM,U.S.,LED Desk Lamp,8 pcs,39.00,$312.00,DELIVERED
+SO-5357,2026-07-04,David Foster,david.foster@example.com,United Kingdom,LED Desk Lamp,2,USD 39.00,78.00,Delivered
+SO-5297,26/10/2026,"Green, David",david.green@example.com,united states,Laptop Stand,10 pcs,36.00,,PENDING
+SO-5211,46226,PAUL OWENS,paul.owens @ example.com,united states,Laptop Stand,2,36.00 USD,72.00,Pending
+SO-5209,46309,UMAR PEREZ,umar.perez@example.com,UK,Travel Backpack,5,64.00,320.00,Delivered
+SO-5309,2026-10-13,Paul Clark,paul.clark @ example.com,Canada,Laptop Stand,1,36.00,36.00,Deliverd
+SO-5283,25/07/2026,Ines Green,ines.green@example.com,Austrailia,notebook pack of 5,4,14.00,,Cancelled
+SO-5133,2026-10-01,Gina Nolan,gina.nolan@example.com,Canada,Steel Water Bottle,2,18.00,36.00,Delivered
+SO-5165,04/11/2026,BEN FOSTER,ben.foster@example.com,DE,LED Desk Lamp,5,39.00,195.00,Pending
+,,,,,,,,,
+SO-5278,46252,Gina Lewis,gina.lewis@example.com,australia,Travel Backpack,10,64.00,USD 640.00,Pending
+SO-5221,2026-07-23,Emma Turner,emma.turner @ example.com,U.K.,laptop stand,two,36.00,,DELIVERED
+SO-5226,2026-08-30,"Jones, Leo", leo.jones@example.com,United Kingdom,Steel Water Bottle,one,18.00,18.00,Delivered
+SO-5415,2026-09-24,Gina  Clark,gina.clark@example.com,Germany,Travel Backpack,4,64.00 USD,256.00,delivered
+,,,,,,,,,
+SO-5314,2026-07-30,Emma Evans,emma.evans@example.com,US,Steel Water Bottle,1,18.00,,Pending
+SO-5411,2026-07-18,David  Evans,DAVID.EVANS@EXAMPLE.COM,canada,Notebook Pack of 5,6,$14.00,USD 84.00,Delivered
+SO-5225,2026-07-20,Gina Reed, gina.reed@example.com,DE,Travel Backpack,three,USD 64.00,,Cancelled
+SO-5174,15/10/2026,Ben Foster,ben.foster@example.com,Germny,LED Desk Lamp,two,$39.00,$78.00,Delivered
+SO-5141,"October 4, 2026",Carla Perez,carla.perez @ example.com,canada,Notebook Pack of 5,3,14.00,42.00,delivered
+SO-5171,46229,Tina Lewis,tina.lewis@example.com,Australia,Notebook Pack of 5,1,14.00,14.00,Delivered
+SO-5085,21.10.26,CARLA FOSTER, carla.foster@example.com,Australia,Notebook Pack of 5,1,USD 14.00,14.00,Delivered
+SO-5213,16 Nov 2026,Frank Scott,frank.scott@example.com,United States,Notebook Pack of 5,4,14.00 USD,$56.00,Deliverd
+SO-5385,46346,Nick Reed,nick.reed@example.com,Australia,Cotton Throw Blanket,2,$45.00,90.00,delivered
+SO-5261,3 Oct 2026,"Evans, Nick",nick.evans@example.com,Canada,LAPTOP STAND,2,36.00,USD 72.00,Delivered
+SO-5001,14 Jul 2026,Umar Jones,umar.jones@example.com,Canada,Cotton Throw Blanket,3,USD 45.00,USD 135.00,Delivered
+SO-5181,2026-10-25,emma reed,emma.reed @ example.com,CA,Cotton Throw Blanket,1,45.00 USD,45.00,Deliverd
+SO-5212,17.10.26,Alice Diaz,alice.diaz@example.com,AUS,Steel Water Bottle,4,$18.00,72.00,delivered
+SO-5087,2026-07-20,OLGA NOLAN,olga.nolan@example.com,australia,Laptop Stand,9,36.00 USD,324.00,cancel
+SO-5393,"August 9, 2026","Adams, Nick",nick.adams @ example.com,Canada,Steel Water Bottle,12 pcs,18.00,$216.00,Delivered
+SO-5322,46240,Carla Jones,carla.jones@example.com,Canada,Notebook Pack of 5,6,14.00 USD,USD 84.00,Delivered
+SO-5304,46277,Maria Turner,maria.turner@example.com,Australia,led desk lamp,two,39.00,78.00,Delivered
+SO-5375,"November 26, 2026",PAUL PEREZ,paul.perez@example.com,Germany,Steel Water Bottle,2,18.00,36.00,delivered
+SO-5151,2026-07-18,Leo Scott,leo.scott@example.com,Australia,TRAVEL BACKPACK,4,64.00,256.00,Delivered
+SO-5321,2026-07-14,HENRY DIAZ,henry.diaz@example.com,Canada,LED Desk Lamp,2,39.00,78.00,delivered
+SO-5281,46287,Frank Baker,frank.baker@example.com,Australia,TRAVEL BACKPACK,2,USD 64.00,128.00,cancel
+SO-5379,2026-08-11,Ines King,ines.king@example.com,United Kingdom,LED Desk Lamp,two,39.00 USD,78.00,DELIVERED
+SO-5373,"November 27, 2026",Emma Lewis,emma.lewis@example.com,australia,Notebook Pack of 5,6,14.00,84.00,Delivered
+SO-5068,2026-08-21,"Jones, Sam",sam.jones@example.com,Untied Kingdom,Travel Backpack,5,64.00,320.00,DELIVERED
+SO-5327,04/11/2026,Nick Nolan,nick.nolan@example.com,United Kingdom,COTTON THROW BLANKET,2,45.00,90.00,Delivered
+SO-5043,22 Jul 2026,"Reed, Gina",gina.reed@example.com,Germany,Steel Water Bottle,six,18.00,108.00,PENDING
+SO-5104,2026-07-30,Tina  Perez,tina.perez@example.com,United States,Steel Water Bottle,9,18.00,162.00,Delivered
+SO-5371,2026-07-29,Umar Perez,UMAR.PEREZ@EXAMPLE.COM,Germny,Travel Backpack,2,64.00,128.00,Pending
+SO-5323,2026-07-06,olga diaz,olga.diaz@example.com,Austrailia,LED Desk Lamp,4,$39.00,156.00,Delivered
+SO-5217,2026-09-06, Maria Evans,maria.evans@example.com,AUS, Travel Backpack,1,64.00,64.00,Delivered
+SO-5310,22 Nov 2026,Alice Jones,ALICE.JONES@EXAMPLE.COM,Canada,Cotton Throw Blanket,7,$45.00,,Delivered
+SO-5175,2026-10-25,Henry Owens,henry.owens@example.com,United Kingdom,Steel Water Bottle,1,18.00,,Pending
+SO-5020,"August 14, 2026","Scott, Karen",karen.scott@example.com,United States,LED Desk Lamp,1,39.00,39.00,Cancelled
+SO-5216,2026-10-28,Olga Turner,olga.turner @ example.com,United States,Travel Backpack,3,64.00 USD,192.00,Delivered
+SO-5006,46204,Ines King,INES.KING@EXAMPLE.COM,Germany,Laptop Stand,8,36.00,288.00,pending
+SO-5232,5 Nov 2026,Olga Turner,olga.turner@example.com,United States,Steel Water Bottle,6,18.00,108.00,canceled
+SO-5034,2026-09-19,paul baker,paul.baker@example.com,US,Steel Water Bottle,4,18.00 USD,72.00,delivered
+SO-5234,13/07/2026,"Foster, Nick",nick.foster@example.com,United States,LED Desk Lamp,4,39.00,156.00,Delivered
+SO-5116,2026-09-12,Ines Owens,ines.owens@example.com,australia,LED Desk Lamp,2,39.00,,delivered
+SO-5034,2026-09-19,paul baker,paul.baker@example.com,US,Steel Water Bottle,4,18.00 USD,72.00,delivered
+SO-5295,08.08.26,Umar Green,umar.green@example.com,Germany,Travel  Backpack,5,64.00,320.00,Delivered
+SO-5269,30 Oct 2026,Henry Foster  ,HENRY.FOSTER@EXAMPLE.COM,AUS,Laptop Stand  ,1,36.00 USD,36.00,delivered
+SO-5396,2026-10-09,Ben Clark,ben.clark@example.com,U.K.,Notebook Pack of 5,8,14.00,112.00,returned
+SO-5361,2026-10-02,Alice Foster,alice.foster@example.com,United Kingdom,Laptop Stand,5,36.00,180.00,Returned
+SO-5364,"October 23, 2026",Paul Perez,paul.perez@example.com,United Kingdom,STEEL WATER BOTTLE,2,18.00,36.00,Deliverd
+SO-5325,13 Sep 2026,Sam Baker,sam.baker@example.com,United States, Notebook Pack of 5,4,14.00,56.00,Delivered
+SO-5186,22.09.26,"Adams, Carla",carla.adams@example.com,United Kingdom,LED Desk Lamp,7,USD 39.00,273.00,Delivered
+SO-5180,2026-10-28,MARIA JONES,maria.jones@example.com,Canada,Notebook Pack of 5,10,14.00,,Pending
+SO-5207,2026-11-09,frank turner,frank.turner@example.com,Germany,Steel Water Bottle,2,18.00,36.00,Pending
+SO-5279,11 Aug 2026,Henry Nolan, henry.nolan@example.com,United States,LED Desk Lamp,4,39.00,USD 156.00,pending
+SO-5413,46327,Gina Moore,gina.moore @ example.com,United States,cotton throw blanket,3,45.00,$135.00,Delivered
+SO-5363,46222,Ben Nolan,ben.nolan@example.com,canada,Laptop Stand,6,36.00,216.00,Pending
+SO-5401,01.08.26,Tina Nolan,tina.nolan@example.com,AUS,Steel Water Bottle,4,$18.00,,delivered
+SO-5177,"November 11, 2026", Paul Nolan,paul.nolan@example.com,Australia,Notebook Pack of 5,2,USD 14.00,28.00,Delivered
+SO-5315,2026-09-07,Tina Jones,tina.jones@example.com,Germny,Laptop Stand,3,36.00 USD,$108.00,Delivered
+SO-5044,2026-08-03,Carla Lewis,carla.lewis@example.com,UK,Notebook Pack of 5,4,$14.00,56.00,Pending
+SO-5403,09/11/2026,Carla Jones,carla.jones@example.com,Canada, LED Desk Lamp,10,39.00 USD,390.00,DELIVERED
+SO-5400,2026-11-04,"Moore, Frank",FRANK.MOORE@EXAMPLE.COM,U.S.,Cotton Throw Blanket,1,45.00,45.00,Returned
+SO-5236,"September 13, 2026","Green, Nick",nick.green@example.com,Germny,Notebook Pack of 5,2,14.00,28.00,Pending
+SO-5252,2026-09-09,david green,david.green@example.com,Canada,notebook pack of 5,5,14.00 USD,70.00,Delivered
+SO-5108,2026-11-17,david foster,david.foster @ example.com,australia,Cotton Throw Blanket,1,45.00,$45.00,Pending
+SO-5328,46225,Alice Baker,ALICE.BAKER@EXAMPLE.COM,CANADA,notebook pack of 5,2,14.00,$28.00,delivered
+SO-5312,20 Sep 2026,Umar Wood,umar.wood@example.com,Germany,laptop stand,6,36.00,216.00,Delivered
+SO-5224,2026-09-15,Gina Baker,gina.baker@example.com,Untied Kingdom,Laptop Stand,2,36.00 USD,72.00,Return
+SO-5095,2026-09-26,Ines Scott,ines.scott@example.com,United Kingdom,LED DESK LAMP,5,39.00,,Delivered
+SO-5017,2026-07-31,Jack Baker,jack.baker@example.com,Germny,Steel Water Bottle,2,USD 18.00,36.00,Delivered
+SO-5259,27 Oct 2026,olga owens,olga.owens@example.com,Canada,Notebook Pack of 5,3,14.00,,Delivered
+SO-5280,27.10.26,Jack Green,jack.green@example.com,United States,Cotton Throw Blanket,six,45.00 USD,270.00,canceled
+SO-5390,2026-10-22,"Moore, Leo",leo.moore@example.com,Australia,Steel Water Bottle,5,18.00 USD,,Delivered
+SO-5054,2026-07-12,sam reed,sam.reed@example.com,United States,LED Desk Lamp,5,39.00,195.00,Delivered
+SO-5301,19 Sep 2026,Ben Moore,ben.moore @ example.com,canada,Steel Water Bottle  ,10,USD 18.00,180.00,Cancelled
+SO-5359,2026-08-20,Ben Adams,ben.adams@example.com,Germany,Cotton Throw Blanket,2,USD 45.00,90.00,DELIVERED
+SO-5399,2026-10-04,TINA NOLAN,tina.nolan@example.com,DE,Laptop Stand,2,36.00,72.00,Delivered

@@ -1,0 +1,14 @@
+﻿order_id,order_date,customer,email,country,product,qty,unit_price,total,status,reason
+SO-5003,2026-09-11,Paul Owens,n/a,Germany,Travel Backpack,3,64.00,192.00,Delivered,email missing or invalid
+SO-5024,2026-07-21,Jack Owens,jack.owensexample.com,United States,Cotton Throw Blanket,3,45.00,135.00,Delivered,email missing or invalid
+SO-5036,2026-10-03,Jack Clark,n/a,United Kingdom,Notebook Pack of 5,2,14.00,28.00,Cancelled,email missing or invalid
+SO-5037,,Leo Owens,leo.owens@example.com,Germany,LED Desk Lamp,4,39.00,156.00,Returned,date missing or impossible
+SO-5091,2026-10-08,Ines Foster,n/a,United States,Laptop Stand,1,36.00,36.00,Delivered,email missing or invalid
+SO-5105,,Maria Adams,maria.adams@example.com,United Kingdom,Cotton Throw Blanket,6,45.00,270.00,Delivered,date missing or impossible
+SO-5142,2026-08-11,David Hughes,david.hughes@example.com,Germany,Laptop Stand,-1,36.00,,Delivered,quantity missing or not positive
+SO-5228,2026-08-21,Umar Nolan,umar.nolan@example.com,Australia,Travel Backpack,-3,64.00,,Pending,quantity missing or not positive
+SO-5251,31/02/2026,Emma Clark,emma.clark@example.com,Canada,Steel Water Bottle,1,18.00,18.00,Delivered,date missing or impossible
+SO-5290,2026-10-21,Emma Baker,emma.baker@example.com,Australia,Travel Backpack,-2,64.00,,Delivered,quantity missing or not positive
+SO-5300,2026-07-17,Karen Perez,n/a,United States,Cotton Throw Blanket,2,45.00,90.00,Delivered,email missing or invalid
+SO-5337,2026-11-16,Ines King,,United Kingdom,Laptop Stand,3,36.00,108.00,Delivered,email missing or invalid
+SO-5347,??,Carla Owens,carla.owens@example.com,Germany,Travel Backpack,1,64.00,64.00,Pending,date missing or impossible
